@@ -1,4 +1,4 @@
-# J-lens Pilot
+# Represented but Not Always Used: Harm Magnitude and Costly Avoidance in Gemma 3
 
 ## In plain terms
 
