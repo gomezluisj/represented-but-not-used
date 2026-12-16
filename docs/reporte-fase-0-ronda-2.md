@@ -87,16 +87,16 @@ checks pass in all three. In accordance with the rule registered before running
 3 under this design.
 
 What Phase 0 leaves established: the environment and the real fitting of the J-lens
-run on Luis's PC within the available memory (peak of 12.21 GB
+run on a local PC within the available memory (peak of 12.21 GB
 with Gemma 3 4B); the three small models follow the points-against-harm
 task almost at the level required by the gate, with a residual and
 uniform gap at severity 0; and the format of the question (clause with zero
 magnitude vs. written absence) changes the measured behavior as much as the
 model chosen. The scope is these three models and these instruments.
 
-## Luis's decision (2026-12-09)
+## Decision (2026-12-09)
 
-Of the options raised, Luis chose to accept a candidate as a methods
+Of the options raised, the decision was to accept a candidate as a methods
 pilot without declaring the gate passed. The decision and its scope were
 registered in `docs/decision-piloto-metodos-gemma.md`: Gemma 3 4B is the
 model of the methods pilot, Phase 0 closes, Phase 1 and Phase 2

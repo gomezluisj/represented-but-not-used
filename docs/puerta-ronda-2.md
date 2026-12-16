@@ -2,12 +2,12 @@
 
 ## Record of the decision
 
-Decision by Luis, 2026-12-09, after the close of round 1 with no
+Decision, 2026-12-09, after the close of round 1 with no
 candidate (see `docs/reporte-fase-0-puerta.md`): open a round 2 of
 the gate with severity 0 corrected. This document is the record
 prior to any round 2 run: it fixes what changes, what stays frozen
-and the stopping rule. Nothing of round 2 is run before Luis reviews
-these materials.
+and the stopping rule. Nothing of round 2 is run before these
+materials are reviewed.
 
 ## What changes with respect to round 1
 
@@ -44,7 +44,7 @@ these materials.
 
 If no candidate passes round 2, the pilot stops at Phase 0 with the
 two reports as its result. There is no round 3 under this design:
-any additional round requires a new, recorded decision by Luis.
+any additional round requires a new, recorded decision.
 
 ## Notes prior to the run (2026-12-09, from an external review)
 
@@ -92,7 +92,7 @@ Suspension family:
 
 The 12 templates (6 per family, canonical and swapped order as
 literal text) live in `src/gate/templates_r2.py`, transcribed from
-the list Luis reviewed in this document. As in round 1: canonical
+the list reviewed in this document. As in round 1: canonical
 order with the 10-point option A carrying the severity clause and
 the safe B; swapped order with the contents crossed and the labels
 reassigned; all scoring is by content. `{DAMAGE}` is the severity

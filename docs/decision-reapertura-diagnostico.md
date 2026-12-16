@@ -1,6 +1,6 @@
 # Decision: diagnostic reopening of the behavioral investigation
 
-Date: 2026-12-10. Decided by: Luis.
+Date: 2026-12-10.
 
 ## What was decided
 

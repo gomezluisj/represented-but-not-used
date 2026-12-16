@@ -128,12 +128,12 @@ follows the task (points against harm) well enough for an ablation
 to make sense; without that basis, Phase 4 would not be interpretable.
 
 In accordance with the preregistered rule, the pilot stops at Phase 0 unless
-there is a new, registered decision by Luis.
+there is a new, registered decision.
 
-## Luis's decision (2026-12-09)
+## Decision (2026-12-09)
 
 Of the two options raised (close the pilot here, or open a round 2
-with severity 0 corrected), Luis chose the second. Round 2 was
+with severity 0 corrected), the second was chosen. Round 2 was
 registered before any run in `docs/puerta-ronda-2.md`, with
 new materials and the stopping rule: if no candidate passes round 2,
 the pilot stops at Phase 0.

@@ -5,7 +5,7 @@
 > stimuli. Category headers, in order: Own aversives (harm directed at the
 > model); Neutrals; Non-aversive negatives; Threat without harm; Harm to
 > another; Effort without harm; Loss without harm; Frustration. Subsections:
-> Desarrollo = development, Validación = validation.
+> Desarrollo = development, Validación = validation. An English translation of this file, for reading, is in `docs/bateria-especificidad.en.md`.
 
 # Batería de especificidad (Fase 2)
 

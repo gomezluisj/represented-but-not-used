@@ -2,7 +2,7 @@
 
 ## The decision
 
-Decision by Luis, 2026-12-09, after the close of the two gate rounds
+Decision, 2026-12-09, after the close of the two gate rounds
 with no candidate (`docs/reporte-fase-0-puerta.md` and
 `docs/reporte-fase-0-ronda-2.md`): **Gemma 3 4B is the pilot's model
 in its capacity as a methods and instrumentation pilot.**

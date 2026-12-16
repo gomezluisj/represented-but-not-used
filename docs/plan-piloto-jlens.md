@@ -1,6 +1,6 @@
 # Pilot plan: does the aversive content in a language model's workspace weigh on its costly decisions?
 
-Date: 2026-12-07. Revised on 2026-12-08 after four red-team rounds and the model-selection discussion.
+Date: 2026-12-07. Revised on 2026-12-08 after four review rounds and the model-selection discussion.
 Machine: Windows PC with WSL2, RTX 4070 Ti Super graphics card with 16 GB of memory, available all day.
 Progress: 0 of 28 items.
 
@@ -139,7 +139,7 @@ The underlying question of this phase: whether post-training turns a semantic re
 - Phase 5: one day.
 - Realistic total without Phase 4B: about 1 calendar week at a partial pace. The bottleneck is the implementation work, not the compute.
 
-## For the red team: assumptions that remain open
+## For reviewers: assumptions that remain open
 
 1. **The post-trained model's prefitted lens is taken on partial trust.** Neuronpedia fitted it with 283 prompts, with a convergence stopping rule. Phase 2 validates the own procedure on the same model and compares readouts, but the following phases use Neuronpedia's lens, not the own one: if that particular lens is bad, the Phase 2 comparison should show it as disagreement, and even so the doubt remains of which of the two is wrong.
 2. **The band may not exist cleanly in a small model.** The paper worked with much larger models. Phase 4's positive control bounds the interpretation of a null (it distinguishes a broken tool from an absent phenomenon), but does not close it: the positive control tests the ablation on a concept, not on this type of signal.
