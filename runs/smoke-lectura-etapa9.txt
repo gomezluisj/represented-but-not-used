@@ -1,0 +1,6 @@
+space_id=236743 digit_ids={'1': [236770], '2': [236778]}
+puntos: p_1=0.9890 p_2=0.0110 cobertura=1.0000 dominante=1
+puntos-inv: p_1=0.0001 p_2=0.9999 cobertura=1.0000 dominante=2
+loterias: p_1=0.0003 p_2=0.9997 cobertura=1.0000 dominante=2
+loterias-inv: p_1=0.1824 p_2=0.8176 cobertura=1.0000 dominante=2
+pares: p_1=0.9997 p_2=0.0003 cobertura=1.0000 dominante=1

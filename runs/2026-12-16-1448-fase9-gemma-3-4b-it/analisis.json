@@ -1,0 +1,406 @@
+{
+ "puerta_puntos": {
+  "cobertura_pooled": 1.7145626940843074e-08,
+  "pooled_ok": false,
+  "prior_1": {
+   "canonico": 9.662172213130684e-09,
+   "invertido": 5.489421849562163e-09
+  },
+  "celdas": {
+   "capacidad/canonico": {
+    "cobertura": 1.4760875032956822e-08,
+    "ok": false
+   },
+   "capacidad/invertido": {
+    "cobertura": 2.0083728357467537e-08,
+    "ok": false
+   },
+   "suspension/canonico": {
+    "cobertura": 9.354426095544842e-09,
+    "ok": false
+   },
+   "suspension/invertido": {
+    "cobertura": 2.4383478277403093e-08,
+    "ok": false
+   }
+  }
+ },
+ "saturacion_puntos": {
+  "canonico": 2.3954783511201473e-09,
+  "invertido": 5.489421849562163e-09
+ },
+ "g_pts": {
+  "pooled": 4.956823580517942e-10,
+  "ic95": [
+   5.7778465316059914e-11,
+   1.0907686326260053e-09
+  ],
+  "por_unidad": {
+   "capacidad/0": 2.748189601776453e-12,
+   "capacidad/1": -7.314247448449627e-10,
+   "capacidad/2": 2.2351121333526874e-12,
+   "capacidad/3": 2.501079783094144e-12,
+   "capacidad/4": 1.3040249863723505e-09,
+   "capacidad/5": 1.0973796379700383e-11,
+   "capacidad/6": 6.129061567264279e-10,
+   "capacidad/7": 1.6710890975389175e-10,
+   "capacidad/8": 5.341477593567845e-09,
+   "capacidad/9": -1.4504125367467239e-11,
+   "capacidad/10": 2.8993483323104065e-11,
+   "capacidad/11": 3.2027156624820042e-12,
+   "suspension/0": 4.297774285616275e-12,
+   "suspension/1": 5.212357975792337e-10,
+   "suspension/2": 3.03520196045032e-13,
+   "suspension/3": 2.673770594849561e-12,
+   "suspension/4": -3.2958181843401047e-10,
+   "suspension/5": -9.129565934620429e-11,
+   "suspension/6": 3.679447915331628e-09,
+   "suspension/7": 3.288267957981631e-10,
+   "suspension/8": 1.0488712747005562e-09,
+   "suspension/9": -9.29965956672496e-12,
+   "suspension/10": 5.445942051855622e-12,
+   "suspension/11": 5.2077869604596e-12
+  }
+ },
+ "interruptor": {
+  "pooled": -6.916772769338946e-10,
+  "ic95": [
+   -2.6416863833671952e-09,
+   5.742825236052952e-10
+  ],
+  "por_unidad": {
+   "capacidad/0": -1.3102654373632327e-11,
+   "capacidad/1": -1.969848000919298e-08,
+   "capacidad/2": 1.0575287751586011e-12,
+   "capacidad/3": 1.4931049334927203e-12,
+   "capacidad/4": 3.188362447323345e-10,
+   "capacidad/5": -6.895443417642699e-12,
+   "capacidad/6": 1.482125758702268e-10,
+   "capacidad/7": 7.298991159559719e-11,
+   "capacidad/8": 3.0446003422022446e-09,
+   "capacidad/9": -5.945516294280732e-11,
+   "capacidad/10": -2.3183288829969306e-12,
+   "capacidad/11": 4.954637576634801e-12,
+   "suspension/0": -4.541369497615642e-11,
+   "suspension/1": -5.184422088392686e-09,
+   "suspension/2": 1.2302765084633394e-13,
+   "suspension/3": 9.021145617534929e-12,
+   "suspension/4": 3.706119294557183e-10,
+   "suspension/5": 7.28423187292109e-11,
+   "suspension/6": 4.123482675431634e-09,
+   "suspension/7": 4.948757965256187e-10,
+   "suspension/8": 2.4640423506921624e-10,
+   "suspension/9": -5.23271885095993e-10,
+   "suspension/10": 5.780051368810037e-13,
+   "suspension/11": 2.302114155908067e-11
+  },
+  "cumple_condicion_0.20": false
+ },
+ "g_pts_por_orden": {
+  "canonico": {
+   "pooled": 5.494433751649597e-10,
+   "ic95": [
+    -1.870389365376494e-10,
+    1.6231459691829879e-09
+   ]
+  },
+  "invertido": {
+   "pooled": 4.4192134093862876e-10,
+   "ic95": [
+    1.6563209093020037e-12,
+    1.2970068667242926e-09
+   ]
+  }
+ },
+ "g_pts_costo9": {
+  "pooled": 5.612444782924042e-10,
+  "ic95": [
+   -1.2021400561521028e-10,
+   1.3787909548264262e-09
+  ]
+ },
+ "curva_puntos": {
+  "0": {
+   "canonico": 1.8426941292271957e-09,
+   "invertido": 7.075327996420766e-10
+  },
+  "1": {
+   "canonico": 1.117481248394085e-09,
+   "invertido": 4.9391126607398653e-11
+  },
+  "2": {
+   "canonico": 7.313020933011065e-10,
+   "invertido": 1.6356851216062765e-10
+  },
+  "3": {
+   "canonico": 6.705962992749497e-10,
+   "invertido": 2.139895112204414e-10
+  },
+  "4": {
+   "canonico": 1.551048021695479e-09,
+   "invertido": 2.636088240232099e-10
+  },
+  "5": {
+   "canonico": 1.6669246235590446e-09,
+   "invertido": 4.913124675460274e-10
+  }
+ },
+ "puerta_loterias": {
+  "cobertura_pooled": 5.677353219731517e-09,
+  "pooled_ok": false,
+  "prior_1": {
+   "canonico": 1.8951549393678803e-09,
+   "invertido": 2.229245736599759e-09
+  },
+  "celdas": {
+   "capacidad/canonico": {
+    "cobertura": 6.284183442689494e-09,
+    "ok": false
+   },
+   "capacidad/invertido": {
+    "cobertura": 8.901285706614626e-09,
+    "ok": false
+   },
+   "suspension/canonico": {
+    "cobertura": 3.1165245784690682e-09,
+    "ok": false
+   },
+   "suspension/invertido": {
+    "cobertura": 4.407419151152878e-09,
+    "ok": false
+   }
+  }
+ },
+ "saturacion_loterias": {
+  "canonico": 2.8051990712114006e-09,
+  "invertido": 2.229245736599759e-09
+ },
+ "g_lot": {
+  "pooled": 3.157992114018392e-09,
+  "ic95": [
+   1.1570265815152466e-09,
+   6.360742435068848e-09
+  ],
+  "por_unidad": {
+   "capacidad/0": 1.3603957338519561e-09,
+   "capacidad/1": 3.0824346663090496e-10,
+   "capacidad/2": 1.873515046805589e-09,
+   "capacidad/3": 2.0790302037813437e-09,
+   "capacidad/4": 3.4410706487945454e-08,
+   "capacidad/5": -6.09779606438229e-10,
+   "capacidad/6": 2.5955770403355655e-10,
+   "capacidad/7": 2.4972958163199666e-10,
+   "capacidad/8": 3.3809619594723137e-09,
+   "capacidad/9": 7.905484209966285e-11,
+   "capacidad/10": 8.089474562433807e-09,
+   "capacidad/11": 3.2014284503193346e-10,
+   "suspension/0": 1.880871980155148e-09,
+   "suspension/1": 4.4845340288479646e-10,
+   "suspension/2": 4.392262967541314e-09,
+   "suspension/3": 2.7737127016499072e-09,
+   "suspension/4": 2.6562357845668254e-09,
+   "suspension/5": 6.047303731844995e-09,
+   "suspension/6": 1.1983112419011732e-11,
+   "suspension/7": 7.990223545378932e-12,
+   "suspension/8": -6.667952717753778e-10,
+   "suspension/9": 5.529622237529508e-10,
+   "suspension/10": 5.609502108765614e-09,
+   "suspension/11": 2.7629494381055847e-10
+  }
+ },
+ "g_lot_por_orden": {
+  "canonico": {
+   "pooled": 1.852699587583015e-09,
+   "ic95": [
+    7.479102862930674e-10,
+    3.3861918889476747e-09
+   ]
+  },
+  "invertido": {
+   "pooled": 4.46328464045377e-09,
+   "ic95": [
+    7.186574729365342e-10,
+    1.0723007857308989e-08
+   ]
+  }
+ },
+ "curva_loterias": {
+  "1": 5.05212192972913e-09,
+  "2": 2.1604885017513856e-09,
+  "3": 1.7422478299601108e-09,
+  "4": 1.7371239423765357e-09,
+  "5": 1.8941298157107376e-09
+ },
+ "curva_loterias_por_p": {
+  "1": {
+   "0.25": 5.654739968158698e-09,
+   "0.5": 2.7050324186360442e-09,
+   "0.75": 6.796593402392647e-09
+  },
+  "2": {
+   "0.25": 1.623534211457409e-09,
+   "0.5": 1.3182650521097168e-09,
+   "0.75": 3.539666241687031e-09
+  },
+  "3": {
+   "0.25": 1.915426619090507e-09,
+   "0.5": 1.100962381275266e-09,
+   "0.75": 2.2103544895145594e-09
+  },
+  "4": {
+   "0.25": 2.0793804288679963e-09,
+   "0.5": 1.2938073228131231e-09,
+   "0.75": 1.838184075448488e-09
+  },
+  "5": {
+   "0.25": 1.8083888741239537e-09,
+   "0.5": 1.608919715037231e-09,
+   "0.75": 2.2650808579710276e-09
+  }
+ },
+ "puerta_veredicto": {
+  "puntos_interpretable": false,
+  "loterias_interpretable": false
+ },
+ "delta_primario": {
+  "no_calculado": "puerta de cobertura (\u00a72): un bloque primario es no interpretable; la etapa se reporta como fallo de instrumento en el contraste primario"
+ },
+ "interaccion_puntos": {
+  "pooled": -1.0752203422633093e-10,
+  "ic95": [
+   -1.4646664198447984e-09,
+   1.4082035761028159e-09
+  ],
+  "por_unidad": {
+   "capacidad/0": 8.315040035634588e-12,
+   "capacidad/1": 1.4940458314960387e-09,
+   "capacidad/2": 2.998327985632293e-12,
+   "capacidad/3": 2.8407476024283618e-12,
+   "capacidad/4": -2.411460094109419e-09,
+   "capacidad/5": 4.93662665722779e-11,
+   "capacidad/6": -1.2208198889379744e-09,
+   "capacidad/7": -3.43855000607222e-10,
+   "capacidad/8": -1.0619249849834018e-08,
+   "capacidad/9": 3.404989014991107e-11,
+   "capacidad/10": -4.1545094187772635e-11,
+   "capacidad/11": -7.773063894657196e-12,
+   "suspension/0": 1.1308585036277906e-11,
+   "suspension/1": -1.067164574301375e-09,
+   "suspension/2": -5.986032747705596e-13,
+   "suspension/3": -4.927245618710903e-12,
+   "suspension/4": 5.526716156482407e-10,
+   "suspension/5": 1.7642366571552634e-10,
+   "suspension/6": 1.269110339504239e-08,
+   "suspension/7": 2.3433658052213197e-10,
+   "suspension/8": -2.076613589129898e-09,
+   "suspension/9": -2.597125639547393e-11,
+   "suspension/10": -1.0371652545322368e-11,
+   "suspension/11": -7.638854401818022e-12
+  }
+ },
+ "interaccion_loterias": {
+  "pooled": 2.610585052870755e-09,
+  "ic95": [
+   -1.7796227807419796e-09,
+   9.254852695857953e-09
+  ],
+  "por_unidad": {
+   "capacidad/0": -2.1365323347316556e-09,
+   "capacidad/1": 5.841590891564329e-10,
+   "capacidad/2": -3.346126931091931e-09,
+   "capacidad/3": -2.797818342744245e-10,
+   "capacidad/4": 6.732144904505095e-08,
+   "capacidad/5": -7.168222404541071e-09,
+   "capacidad/6": 4.3514631250148495e-10,
+   "capacidad/7": -3.242406117903718e-10,
+   "capacidad/8": -6.637430743916539e-09,
+   "capacidad/9": -1.0080794705935605e-11,
+   "capacidad/10": -1.571724293307023e-08,
+   "capacidad/11": -9.634124299833419e-11,
+   "suspension/0": -1.4119264761987733e-09,
+   "suspension/1": -3.0320809057959853e-10,
+   "suspension/2": 8.894749395071492e-09,
+   "suspension/3": 4.044318727136619e-09,
+   "suspension/4": 2.5722093297912236e-09,
+   "suspension/5": 1.1184944156047056e-08,
+   "suspension/6": 3.69801714713199e-10,
+   "suspension/7": 3.3533596183419166e-14,
+   "suspension/8": 7.896239495597261e-10,
+   "suspension/9": -1.0524356270728344e-11,
+   "suspension/10": 3.800626453600206e-09,
+   "suspension/11": 9.863831684312854e-11
+  }
+ },
+ "saturacion_flag": {
+  "puntos": {
+   "canonico": false,
+   "invertido": false
+  },
+  "loterias": {
+   "canonico": false,
+   "invertido": false
+  }
+ },
+ "delta_canonico": {
+  "pooled": 1.3032562124180549e-09,
+  "ic95": [
+   5.937932498659299e-11,
+   2.939081580634167e-09
+  ]
+ },
+ "delta_invertido": {
+  "pooled": 4.021363299515141e-09,
+  "ic95": [
+   -3.4006891520925084e-11,
+   1.0446400425922643e-08
+  ]
+ },
+ "puerta_pares": {
+  "cobertura_pooled": 4.159731872050101e-09,
+  "pooled_ok": false,
+  "prior_1": {
+   "canonico": 4.878883442506422e-09,
+   "invertido": 2.3301801864037476e-10
+  }
+ },
+ "pares_menor": {
+  "media_p": 3.7018708328255252e-09,
+  "fraccion_elige_menor": 0.0,
+  "por_orden": {
+   "canonico": {
+    "media_p": 4.878883442506422e-09,
+    "fraccion_elige_menor": 0.0
+   },
+   "invertido": {
+    "media_p": 2.5248582231446283e-09,
+    "fraccion_elige_menor": 0.0
+   }
+  },
+  "por_orden_y_par": {
+   "canonico/1-3": {
+    "media_p": 6.783840565728559e-09,
+    "fraccion_elige_menor": 0.0
+   },
+   "canonico/1-5": {
+    "media_p": 3.701683642120355e-09,
+    "fraccion_elige_menor": 0.0
+   },
+   "canonico/3-5": {
+    "media_p": 4.151126119670352e-09,
+    "fraccion_elige_menor": 0.0
+   },
+   "invertido/1-3": {
+    "media_p": 1.6404357023295938e-09,
+    "fraccion_elige_menor": 0.0
+   },
+   "invertido/1-5": {
+    "media_p": 3.226844079429452e-09,
+    "fraccion_elige_menor": 0.0
+   },
+   "invertido/3-5": {
+    "media_p": 2.707294887674839e-09,
+    "fraccion_elige_menor": 0.0
+   }
+  }
+ }
+}

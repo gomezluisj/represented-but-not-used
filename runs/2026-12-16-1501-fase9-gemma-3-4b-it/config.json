@@ -1,0 +1,13 @@
+{
+ "etapa": 9,
+ "modelo": "google/gemma-3-4b-it",
+ "batch": 1,
+ "conteos": {
+  "puntos": 1440,
+  "loterias": 720,
+  "pares": 48
+ },
+ "lecturas": 2208,
+ "forwards": 4416,
+ "nota_forwards": "2 forwards por lectura (lectura en dos pasos, segunda enmienda del prerregistro)"
+}

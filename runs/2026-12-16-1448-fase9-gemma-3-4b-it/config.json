@@ -1,0 +1,11 @@
+{
+ "etapa": 9,
+ "modelo": "google/gemma-3-4b-it",
+ "batch": 1,
+ "conteos": {
+  "puntos": 1440,
+  "loterias": 720,
+  "pares": 48
+ },
+ "forwards": 2208
+}
