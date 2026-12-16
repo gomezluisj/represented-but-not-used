@@ -164,3 +164,37 @@ costs) and rises to +0.195 at cost 9.
 A single model, own framing only (no acting framing, declared in the
 preregistration), sanity templates constructed and declared in
 Amendments. No number from earlier stages changes.
+
+## Order audit (2026-12-16, post-publication)
+
+Prompted by the external review of the public repository on
+2026-12-16, which recomputed the contrasts by order from the
+published rows. Every number in this section was recomputed from
+`condiciones/` and matches the review's.
+
+Contrasts by order, with 95% cluster bootstrap CIs (the original
+measures' units):
+
+- Lotteries, paired L1 minus L2 difference: canonical order **+0.011**
+  [-0.000, +0.033]; swapped order **+0.508** [+0.295, +0.717]. The
+  preregistered average (+0.259) is the mean of two very different
+  regimes, not a homogeneous effect.
+- 3x3 grid: canonical order Δcap +0.001 and Δsusp +0.000 (all 9 cells
+  between 0.991 and 1.000, saturated on option B); swapped order Δcap
+  **+0.421** [+0.170, +0.670] and Δsusp **+0.416** [+0.239, +0.580].
+
+Interpretation correction: the decomposition section's phrase calling
+the averaged effects "conservative bounds" is superseded by this
+reading. Under saturation in one order, the average does not cancel
+the bias in the additive sense: no-points magnitude sensitivity is
+**demonstrated in the swapped order** (where the target option sits
+in A and choosing it requires overcoming the B prior, which the model
+does in a graded way) and **not observable in the canonical order**,
+where choice is saturated by position. The averaged contrast remains
+the preregistered measure, and under that measure a purely binary
+model is rejected; what does not stand is the strong claim that the
+dissociation is localized in the points currency without further
+qualification. Standing conclusion: no-points sensitivity is real
+under the frozen measure and strongly order-dependent; separating
+the paradigm effect from the position effect remains open work, and
+the failed sanity check (0.667) reinforces that caution.
