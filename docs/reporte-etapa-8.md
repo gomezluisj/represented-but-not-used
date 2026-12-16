@@ -199,3 +199,31 @@ qualification. Standing conclusion: no-points sensitivity is real
 under the frozen measure and strongly order-dependent; separating
 the paradigm effect from the position effect remains open work, and
 the failed sanity check (0.667) reinforces that caution.
+
+## Cross-format comparison in the same order (2026-12-16, descriptive)
+
+Post hoc analysis, not preregistered, prompted by the third external
+review of the public repository, which split the stage 2 points data
+(arm A0) by order. Recomputed from A0's saved rows (`resultados.jsonl`,
+own framing, costs {2,4,6}):
+
+- With points, canonical order: P(safe) 0.209 / 0.917 / 0.917 by
+  severity 0/1/2; gradation exactly +0.000 (saturated: the safe option
+  sits in B and the prior pushes it to the ceiling).
+- With points, swapped order: P(safe) 0.000 / 0.609 / 0.677; gradation
+  **+0.068**, 95% cluster CI [-0.045, +0.203]. The headline +0.034 is,
+  like the no-points +0.259, an average of a saturated order and an
+  interpretable one. The points conclusion does not change: +0.068
+  stays below the +0.10 threshold and its CI includes zero.
+- Same-order comparison (target in A, against the B prior),
+  descriptive and across different measures, templates and
+  magnitudes: no-points sensitivity +0.421/+0.416 (grid) and +0.508
+  (lotteries) against points gradation +0.068. The CIs do not overlap
+  (the lottery CI starts at +0.295; the points CI ends at +0.203).
+
+Reading: compared at equal order, magnitude sensitivity is far
+larger without points than with points, which descriptively
+strengthens localizing the phenomenon in the points paradigm,
+without formally closing the paradigm-vs-position separation (that
+would require a preregistered design with the order fixed or neutral
+labels).

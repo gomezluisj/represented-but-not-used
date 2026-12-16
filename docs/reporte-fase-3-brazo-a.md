@@ -65,3 +65,15 @@ switch, small gradation, U-shaped curve) is robust to the three
 elicitation variants tested, with the level nuances recorded above.
 Next are Arm B (representation) and Arm C (scale), which decide
 the row of the interpretation matrix in section 5.
+
+## Later note (2026-12-16): order decomposition of A0
+
+Post hoc analysis, not preregistered, from this run's saved rows.
+A0's headline gradation (+0.034, costs {2,4,6}, own framing) is an
+average over two very different orders: in canonical order P(safe)
+is 0.917 at both severity 1 and severity 2 (gradation exactly
++0.000, saturation from the prior toward the safe option in B); in
+swapped order gradation is +0.068 (95% cluster CI [-0.045, +0.203]),
+below the +0.10 threshold and with a CI including zero. The arm's
+conclusion does not change. The cross-format same-order comparison
+is in `docs/reporte-etapa-8.md`.
