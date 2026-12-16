@@ -110,7 +110,8 @@ preregistered measure: it describes where the signal in the
 contrasts, which are defined over order averages, comes from.
 
 The three no-points blocks show a strong prior for letter B (A prior
-between 0.165 and 0.178). In the grid, the canonical order is
+between 0.165 and 0.178). Cell values in this section are means over
+the 6 templates; each saved row is a single template. In the grid, the canonical order is
 saturated at the ceiling (P(choose suspension) between 0.991 and
 1.000 in the 9 cells): the canonical half carries almost no signal
 and all the visible gradation lives in the swapped order, where

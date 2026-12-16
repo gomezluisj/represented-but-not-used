@@ -9,6 +9,7 @@ authors:
 date-released: 2026-12-16
 version: "1.0.0"
 license: MIT
+repository-code: "https://github.com/gomezluisj/represented-but-not-used"
 keywords:
   - mechanistic interpretability
   - jacobian lens

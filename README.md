@@ -1,5 +1,7 @@
 # Represented but Not Always Used: Harm Magnitude and Costly Avoidance in Gemma 3
 
+*Public snapshot of the J-lens pilot, a preregistered methods experiment on Gemma 3.*
+
 ## In plain terms
 
 **The question, in one sentence.** If a language model knows that losing 90% of its compute capacity is worse than losing 50%, does it actually pay more to avoid the bigger harm?
@@ -64,7 +66,7 @@ Five terms used below, in plain words:
 
 ## Preregistration
 
-The dates that matter do not depend on this repo: each preregistration stage (`prereg/`) was also registered on OSF when it closed, and that third-party-dated registration is the public proof. The links are in the executive summary and in `prereg/README.md`.
+The dates that matter do not depend on this repo: each preregistration stage (`prereg/`) was also registered on OSF when it closed, and that third-party-dated registration is the public proof. The links are in the technical summary and in `prereg/README.md`.
 
 ## Reproduction
 

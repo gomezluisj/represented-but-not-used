@@ -77,11 +77,6 @@ dissociation stands, now with a partial substrate located for the
 switch and the demonstration that this substrate is not the axis the
 model could verbalize.
 
-Note (2026-12-16): a seventh preregistered stage later audited this
-causal effect on held-out templates and did not declare it
-generalizable; see `docs/reporte-etapa-7.md`. The causal reading of
-this report should be read together with that audit.
-
 ## Later note (2026-12-16): stage 7 audit and framing precision
 
 This report is stage 6's closing document as written when it closed.
