@@ -1,0 +1,6 @@
+{
+  "model_id": "google/gemma-3-4b-it",
+  "loader": "image-text",
+  "prereg": "etapa-4-2026-12-11",
+  "n": 1440
+}

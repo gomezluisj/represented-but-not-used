@@ -1,0 +1,6 @@
+{
+  "model_id": "google/gemma-3-4b-it",
+  "prereg": "etapa-7-2026-12-15 (OSF https://osf.io/8rwq5)",
+  "condiciones_cargadas_de_checkpoint": [],
+  "extra_presupuesto": "pisos por fold, del split y de banda medidos con capturas de la misma sesion (864 forwards)"
+}

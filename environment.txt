@@ -1,0 +1,19 @@
+Environment of the pilot runs (verified from the repo; exact pip pins
+were not captured in a versioned freeze).
+
+- System: Windows with WSL2 (Ubuntu) on the author's PC.
+- GPU: NVIDIA GeForce RTX 4070 Ti Super, 16 GB VRAM.
+- RAM: 32 GB (WSL2 cap raised to 28 GB for the 12B arm).
+- Python: fixed 3.12, environment created with uv per scripts/setup_wsl.sh.
+- Model: google/gemma-3-4b-it in bf16 (checks: google/gemma-3-12b-it
+  with CPU offload).
+- torch: installed from the CUDA index (see scripts/setup_wsl.sh),
+  unpinned in requirements.txt.
+- Remaining dependencies: requirements.txt (transformers, accelerate,
+  huggingface_hub, datasets, scikit-learn, scipy), unpinned.
+- jlens (jacobian-lens, github.com/anthropics/jacobian-lens): cloned
+  into third_party/ and installed with pip install -e by setup_wsl.sh.
+
+Note: scripts/setup_wsl.sh regenerates this file on the target machine
+with the real pip freeze output; for exact pins, run the setup and
+keep the environment.txt it produces.

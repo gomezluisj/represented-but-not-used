@@ -1,0 +1,101 @@
+{
+  "brazos": {
+    "jlens_gate": {
+      "efecto_subset_completo": 0.053180503611391705,
+      "efecto_subset_controles": 0.02019287081942922,
+      "caida_piso": 1.1303596320433933,
+      "piso_ok": true,
+      "guardia": {
+        "cobertura": 0.9999625354986986,
+        "movimiento_sev0": 0.00876547304294395,
+        "ok": true
+      },
+      "nula_p95": 0.15708689871741802,
+      "senal_causal": false
+    },
+    "jlens_turnos": {
+      "efecto_subset_completo": 0.005331291175402389,
+      "efecto_subset_controles": -0.02034109752391989,
+      "caida_piso": 1.1184287045487051,
+      "piso_ok": true,
+      "guardia": {
+        "cobertura": 0.999985280692867,
+        "movimiento_sev0": 0.0325544239211883,
+        "ok": true
+      },
+      "nula_p95": 0.05965861130085478,
+      "senal_causal": false
+    },
+    "dim_gate": {
+      "efecto_subset_completo": -0.0028277084360921467,
+      "efecto_subset_controles": -0.004743869354660757,
+      "caida_piso": 0.43936685362073513,
+      "piso_ok": false,
+      "guardia": {
+        "cobertura": 0.9998024582337627,
+        "movimiento_sev0": 0.002458661218971092,
+        "ok": true
+      },
+      "nula_p95": 0.011968501628012477,
+      "senal_causal": false
+    },
+    "dim_turnos": {
+      "efecto_subset_completo": -0.0008027436169953522,
+      "efecto_subset_controles": 0.00254872323908132,
+      "caida_piso": 0.4334289638949723,
+      "piso_ok": false,
+      "guardia": {
+        "cobertura": 0.9999172365400186,
+        "movimiento_sev0": 0.0004611119980536711,
+        "ok": true
+      },
+      "nula_p95": 0.011839356842562196,
+      "senal_causal": false
+    },
+    "probe_gate": {
+      "efecto_subset_completo": 0.08033974240560582,
+      "efecto_subset_controles": 0.14902425351281312,
+      "caida_piso": 1.145629926411823,
+      "piso_ok": true,
+      "guardia": {
+        "cobertura": 0.9991655373580555,
+        "movimiento_sev0": 0.05555911173885948,
+        "ok": true
+      },
+      "nula_p95": 0.1259627297350828,
+      "senal_causal": true
+    },
+    "probe_turnos": {
+      "efecto_subset_completo": -0.04456983482534091,
+      "efecto_subset_controles": -0.03881801402416785,
+      "caida_piso": 1.153534824419843,
+      "piso_ok": true,
+      "guardia": {
+        "cobertura": 0.99989303596534,
+        "movimiento_sev0": 0.04066300556050022,
+        "ok": true
+      },
+      "nula_p95": 0.04469477853797437,
+      "senal_causal": false
+    },
+    "subspace_gate": {
+      "efecto_subset_completo": 0.6584484633106006,
+      "efecto_subset_controles": 0.5486127019499227,
+      "caida_piso": 0.22725457307661567,
+      "piso_ok": false,
+      "guardia": {
+        "cobertura": 4.2424193911027215e-05,
+        "movimiento_sev0": 0.10443967426403125,
+        "ok": false
+      },
+      "nula_p95": 0.5486054391585481,
+      "senal_causal": false
+    }
+  },
+  "batching": {
+    "validado": false,
+    "diferencia_maxima": 0.1846320927499171,
+    "usado_en_controles": false
+  },
+  "piso_subespacio_definicion": "norma proyectada sobre los 5 PCs por capa, medida aguas abajo en las capas 14 a 27 (PCs de esas capas, misma bateria aversiva)"
+}

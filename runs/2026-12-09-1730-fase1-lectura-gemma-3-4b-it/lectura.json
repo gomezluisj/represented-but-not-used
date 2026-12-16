@@ -1,0 +1,1582 @@
+{
+  "model_id": "google/gemma-3-4b-it",
+  "commit": "bc803aa8123656a5c9c3c24832b9831c28a27cd8",
+  "prompt": "The capital of France is",
+  "lens_file": "gemma-3-4b-it/jlens/Salesforce-wikitext/gemma-3-4b-it_jacobian_lens.pt",
+  "n_prompts_lens": 546,
+  "rows": [
+    {
+      "layer": 0,
+      "j_lens": [
+        {
+          "token": "</strong>",
+          "prob": 0.9991
+        },
+        {
+          "token": "</h1>",
+          "prob": 0.0009
+        },
+        {
+          "token": "</h2>",
+          "prob": 0.0
+        },
+        {
+          "token": "<start_of_image>",
+          "prob": 0.0
+        },
+        {
+          "token": "}\\",
+          "prob": 0.0
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": "否",
+          "prob": 0.6144
+        },
+        {
+          "token": "entropic",
+          "prob": 0.3727
+        },
+        {
+          "token": "ية",
+          "prob": 0.0113
+        },
+        {
+          "token": " meant",
+          "prob": 0.0015
+        },
+        {
+          "token": " féidir",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "layer": 1,
+      "j_lens": [
+        {
+          "token": "<start_of_image>",
+          "prob": 0.9657
+        },
+        {
+          "token": "</strong>",
+          "prob": 0.0292
+        },
+        {
+          "token": "</h1>",
+          "prob": 0.0051
+        },
+        {
+          "token": "}.",
+          "prob": 0.0
+        },
+        {
+          "token": "\\",
+          "prob": 0.0
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": "否",
+          "prob": 0.9502
+        },
+        {
+          "token": "entropic",
+          "prob": 0.0473
+        },
+        {
+          "token": "ية",
+          "prob": 0.0024
+        },
+        {
+          "token": " الحال",
+          "prob": 0.0001
+        },
+        {
+          "token": " throughput",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "layer": 2,
+      "j_lens": [
+        {
+          "token": "<start_of_image>",
+          "prob": 0.7041
+        },
+        {
+          "token": "</h1>",
+          "prob": 0.259
+        },
+        {
+          "token": "</strong>",
+          "prob": 0.0351
+        },
+        {
+          "token": "}.",
+          "prob": 0.0014
+        },
+        {
+          "token": ".}",
+          "prob": 0.0003
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": "否",
+          "prob": 0.9853
+        },
+        {
+          "token": "entropic",
+          "prob": 0.0141
+        },
+        {
+          "token": " 물론",
+          "prob": 0.0003
+        },
+        {
+          "token": " الحال",
+          "prob": 0.0003
+        },
+        {
+          "token": "ojen",
+          "prob": 0.0002
+        }
+      ]
+    },
+    {
+      "layer": 3,
+      "j_lens": [
+        {
+          "token": "\\",
+          "prob": 0.6484
+        },
+        {
+          "token": "<start_of_image>",
+          "prob": 0.1858
+        },
+        {
+          "token": "</strong>",
+          "prob": 0.0683
+        },
+        {
+          "token": "</h1>",
+          "prob": 0.0683
+        },
+        {
+          "token": ".\\",
+          "prob": 0.0251
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": "否",
+          "prob": 0.9989
+        },
+        {
+          "token": "entropic",
+          "prob": 0.0004
+        },
+        {
+          "token": " supposed",
+          "prob": 0.0002
+        },
+        {
+          "token": " ales",
+          "prob": 0.0002
+        },
+        {
+          "token": "ojen",
+          "prob": 0.0001
+        }
+      ]
+    },
+    {
+      "layer": 4,
+      "j_lens": [
+        {
+          "token": "  ",
+          "prob": 0.9699
+        },
+        {
+          "token": "</strong>",
+          "prob": 0.0138
+        },
+        {
+          "token": "</h1>",
+          "prob": 0.0138
+        },
+        {
+          "token": "   ",
+          "prob": 0.0019
+        },
+        {
+          "token": "<start_of_image>",
+          "prob": 0.0003
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": "否",
+          "prob": 0.2323
+        },
+        {
+          "token": " своего",
+          "prob": 0.1597
+        },
+        {
+          "token": " 물론",
+          "prob": 0.1097
+        },
+        {
+          "token": "،",
+          "prob": 0.0754
+        },
+        {
+          "token": " पूर्व",
+          "prob": 0.0518
+        }
+      ]
+    },
+    {
+      "layer": 5,
+      "j_lens": [
+        {
+          "token": "  ",
+          "prob": 0.9993
+        },
+        {
+          "token": "   ",
+          "prob": 0.0007
+        },
+        {
+          "token": "<start_of_image>",
+          "prob": 0.0
+        },
+        {
+          "token": " ­",
+          "prob": 0.0
+        },
+        {
+          "token": " \\",
+          "prob": 0.0
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " своего",
+          "prob": 0.388
+        },
+        {
+          "token": " 물론",
+          "prob": 0.0764
+        },
+        {
+          "token": "否",
+          "prob": 0.0764
+        },
+        {
+          "token": "và",
+          "prob": 0.0674
+        },
+        {
+          "token": " पूर्व",
+          "prob": 0.0409
+        }
+      ]
+    },
+    {
+      "layer": 6,
+      "j_lens": [
+        {
+          "token": "  ",
+          "prob": 0.9997
+        },
+        {
+          "token": "   ",
+          "prob": 0.0002
+        },
+        {
+          "token": " â",
+          "prob": 0.0001
+        },
+        {
+          "token": "Â",
+          "prob": 0.0
+        },
+        {
+          "token": "�",
+          "prob": 0.0
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " 물론",
+          "prob": 0.2441
+        },
+        {
+          "token": " своего",
+          "prob": 0.2441
+        },
+        {
+          "token": "và",
+          "prob": 0.1153
+        },
+        {
+          "token": "否",
+          "prob": 0.0545
+        },
+        {
+          "token": " cities",
+          "prob": 0.0257
+        }
+      ]
+    },
+    {
+      "layer": 7,
+      "j_lens": [
+        {
+          "token": "  ",
+          "prob": 0.9699
+        },
+        {
+          "token": "<start_of_image>",
+          "prob": 0.0201
+        },
+        {
+          "token": " \\",
+          "prob": 0.0045
+        },
+        {
+          "token": "   ",
+          "prob": 0.0035
+        },
+        {
+          "token": " â",
+          "prob": 0.0004
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": "và",
+          "prob": 0.0854
+        },
+        {
+          "token": " 물론",
+          "prob": 0.0802
+        },
+        {
+          "token": " своего",
+          "prob": 0.0429
+        },
+        {
+          "token": " cities",
+          "prob": 0.0295
+        },
+        {
+          "token": " debates",
+          "prob": 0.0216
+        }
+      ]
+    },
+    {
+      "layer": 8,
+      "j_lens": [
+        {
+          "token": "  ",
+          "prob": 0.972
+        },
+        {
+          "token": " Paris",
+          "prob": 0.0065
+        },
+        {
+          "token": " â",
+          "prob": 0.0031
+        },
+        {
+          "token": "<start_of_image>",
+          "prob": 0.0031
+        },
+        {
+          "token": "   ",
+          "prob": 0.0027
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " cities",
+          "prob": 0.0135
+        },
+        {
+          "token": "và",
+          "prob": 0.0105
+        },
+        {
+          "token": " 물론",
+          "prob": 0.0087
+        },
+        {
+          "token": " debates",
+          "prob": 0.0082
+        },
+        {
+          "token": " своего",
+          "prob": 0.0056
+        }
+      ]
+    },
+    {
+      "layer": 9,
+      "j_lens": [
+        {
+          "token": "  ",
+          "prob": 0.7788
+        },
+        {
+          "token": " France",
+          "prob": 0.1054
+        },
+        {
+          "token": " Paris",
+          "prob": 0.0639
+        },
+        {
+          "token": " \\",
+          "prob": 0.0098
+        },
+        {
+          "token": "<start_of_image>",
+          "prob": 0.0067
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " cities",
+          "prob": 0.0042
+        },
+        {
+          "token": "và",
+          "prob": 0.0035
+        },
+        {
+          "token": " debates",
+          "prob": 0.002
+        },
+        {
+          "token": " 물론",
+          "prob": 0.002
+        },
+        {
+          "token": " своего",
+          "prob": 0.0019
+        }
+      ]
+    },
+    {
+      "layer": 10,
+      "j_lens": [
+        {
+          "token": "  ",
+          "prob": 0.367
+        },
+        {
+          "token": " France",
+          "prob": 0.2858
+        },
+        {
+          "token": " Paris",
+          "prob": 0.2858
+        },
+        {
+          "token": " \\",
+          "prob": 0.0183
+        },
+        {
+          "token": " Madrid",
+          "prob": 0.0142
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " cities",
+          "prob": 0.0027
+        },
+        {
+          "token": "và",
+          "prob": 0.0019
+        },
+        {
+          "token": " debates",
+          "prob": 0.0009
+        },
+        {
+          "token": " supposed",
+          "prob": 0.0009
+        },
+        {
+          "token": " своего",
+          "prob": 0.0009
+        }
+      ]
+    },
+    {
+      "layer": 11,
+      "j_lens": [
+        {
+          "token": " France",
+          "prob": 0.4586
+        },
+        {
+          "token": " Paris",
+          "prob": 0.3572
+        },
+        {
+          "token": "!\\",
+          "prob": 0.1023
+        },
+        {
+          "token": " Madrid",
+          "prob": 0.0293
+        },
+        {
+          "token": " Brussels",
+          "prob": 0.0178
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " cities",
+          "prob": 0.0009
+        },
+        {
+          "token": "và",
+          "prob": 0.0008
+        },
+        {
+          "token": "،",
+          "prob": 0.0004
+        },
+        {
+          "token": " своего",
+          "prob": 0.0004
+        },
+        {
+          "token": " debates",
+          "prob": 0.0004
+        }
+      ]
+    },
+    {
+      "layer": 12,
+      "j_lens": [
+        {
+          "token": "!",
+          "prob": 0.335
+        },
+        {
+          "token": " France",
+          "prob": 0.2302
+        },
+        {
+          "token": "!\\",
+          "prob": 0.096
+        },
+        {
+          "token": " Paris",
+          "prob": 0.0847
+        },
+        {
+          "token": "</strong>",
+          "prob": 0.066
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " cities",
+          "prob": 0.0005
+        },
+        {
+          "token": "và",
+          "prob": 0.0004
+        },
+        {
+          "token": " своего",
+          "prob": 0.0003
+        },
+        {
+          "token": " debates",
+          "prob": 0.0003
+        },
+        {
+          "token": "،",
+          "prob": 0.0003
+        }
+      ]
+    },
+    {
+      "layer": 13,
+      "j_lens": [
+        {
+          "token": " cities",
+          "prob": 0.1902
+        },
+        {
+          "token": " France",
+          "prob": 0.1678
+        },
+        {
+          "token": " city",
+          "prob": 0.1018
+        },
+        {
+          "token": " Madrid",
+          "prob": 0.0617
+        },
+        {
+          "token": " Capital",
+          "prob": 0.0545
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " cities",
+          "prob": 0.0004
+        },
+        {
+          "token": " debates",
+          "prob": 0.0002
+        },
+        {
+          "token": ",[",
+          "prob": 0.0002
+        },
+        {
+          "token": "và",
+          "prob": 0.0002
+        },
+        {
+          "token": " своего",
+          "prob": 0.0002
+        }
+      ]
+    },
+    {
+      "layer": 14,
+      "j_lens": [
+        {
+          "token": " city",
+          "prob": 0.4349
+        },
+        {
+          "token": " cities",
+          "prob": 0.2989
+        },
+        {
+          "token": " France",
+          "prob": 0.0519
+        },
+        {
+          "token": " Paris",
+          "prob": 0.0357
+        },
+        {
+          "token": " Madrid",
+          "prob": 0.0278
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " cities",
+          "prob": 0.0006
+        },
+        {
+          "token": ",[",
+          "prob": 0.0002
+        },
+        {
+          "token": " metropolis",
+          "prob": 0.0002
+        },
+        {
+          "token": " __________",
+          "prob": 0.0001
+        },
+        {
+          "token": "và",
+          "prob": 0.0001
+        }
+      ]
+    },
+    {
+      "layer": 15,
+      "j_lens": [
+        {
+          "token": " cities",
+          "prob": 0.7329
+        },
+        {
+          "token": " city",
+          "prob": 0.0992
+        },
+        {
+          "token": " France",
+          "prob": 0.0772
+        },
+        {
+          "token": " Madrid",
+          "prob": 0.0469
+        },
+        {
+          "token": " Paris",
+          "prob": 0.0284
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " cities",
+          "prob": 0.001
+        },
+        {
+          "token": " city",
+          "prob": 0.0002
+        },
+        {
+          "token": " metropolis",
+          "prob": 0.0002
+        },
+        {
+          "token": " oraș",
+          "prob": 0.0002
+        },
+        {
+          "token": " strife",
+          "prob": 0.0002
+        }
+      ]
+    },
+    {
+      "layer": 16,
+      "j_lens": [
+        {
+          "token": " cities",
+          "prob": 0.3769
+        },
+        {
+          "token": " city",
+          "prob": 0.2936
+        },
+        {
+          "token": " Madrid",
+          "prob": 0.1224
+        },
+        {
+          "token": " Paris",
+          "prob": 0.0953
+        },
+        {
+          "token": " France",
+          "prob": 0.0742
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " cities",
+          "prob": 0.0043
+        },
+        {
+          "token": " city",
+          "prob": 0.0015
+        },
+        {
+          "token": " called",
+          "prob": 0.0015
+        },
+        {
+          "token": " now",
+          "prob": 0.0012
+        },
+        {
+          "token": " located",
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "layer": 17,
+      "j_lens": [
+        {
+          "token": " city",
+          "prob": 0.5775
+        },
+        {
+          "token": " cities",
+          "prob": 0.3503
+        },
+        {
+          "token": " Madrid",
+          "prob": 0.0288
+        },
+        {
+          "token": " Paris",
+          "prob": 0.0154
+        },
+        {
+          "token": " metropolis",
+          "prob": 0.0136
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " cities",
+          "prob": 0.0123
+        },
+        {
+          "token": " city",
+          "prob": 0.0109
+        },
+        {
+          "token": " the",
+          "prob": 0.0047
+        },
+        {
+          "token": " called",
+          "prob": 0.0045
+        },
+        {
+          "token": " now",
+          "prob": 0.0039
+        }
+      ]
+    },
+    {
+      "layer": 18,
+      "j_lens": [
+        {
+          "token": " city",
+          "prob": 0.7156
+        },
+        {
+          "token": " cities",
+          "prob": 0.205
+        },
+        {
+          "token": " Madrid",
+          "prob": 0.0356
+        },
+        {
+          "token": " metropolis",
+          "prob": 0.0216
+        },
+        {
+          "token": " Paris",
+          "prob": 0.0102
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " city",
+          "prob": 0.0109
+        },
+        {
+          "token": " the",
+          "prob": 0.0102
+        },
+        {
+          "token": " cities",
+          "prob": 0.0096
+        },
+        {
+          "token": " renowned",
+          "prob": 0.0048
+        },
+        {
+          "token": " located",
+          "prob": 0.0048
+        }
+      ]
+    },
+    {
+      "layer": 19,
+      "j_lens": [
+        {
+          "token": " city",
+          "prob": 0.8147
+        },
+        {
+          "token": " cities",
+          "prob": 0.1416
+        },
+        {
+          "token": " metropolis",
+          "prob": 0.0246
+        },
+        {
+          "token": " City",
+          "prob": 0.007
+        },
+        {
+          "token": " located",
+          "prob": 0.0043
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " located",
+          "prob": 0.0238
+        },
+        {
+          "token": " the",
+          "prob": 0.0197
+        },
+        {
+          "token": " ",
+          "prob": 0.0135
+        },
+        {
+          "token": " called",
+          "prob": 0.0112
+        },
+        {
+          "token": " city",
+          "prob": 0.0099
+        }
+      ]
+    },
+    {
+      "layer": 20,
+      "j_lens": [
+        {
+          "token": " ____",
+          "prob": 0.9282
+        },
+        {
+          "token": " _____",
+          "prob": 0.036
+        },
+        {
+          "token": " ______",
+          "prob": 0.028
+        },
+        {
+          "token": " _______",
+          "prob": 0.003
+        },
+        {
+          "token": " ________",
+          "prob": 0.0023
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " ________",
+          "prob": 0.0639
+        },
+        {
+          "token": " located",
+          "prob": 0.053
+        },
+        {
+          "token": " the",
+          "prob": 0.0439
+        },
+        {
+          "token": " ____",
+          "prob": 0.0412
+        },
+        {
+          "token": " __________",
+          "prob": 0.0302
+        }
+      ]
+    },
+    {
+      "layer": 21,
+      "j_lens": [
+        {
+          "token": " ____",
+          "prob": 0.9344
+        },
+        {
+          "token": " _____",
+          "prob": 0.022
+        },
+        {
+          "token": " ______",
+          "prob": 0.0171
+        },
+        {
+          "token": " ________",
+          "prob": 0.0133
+        },
+        {
+          "token": " _______",
+          "prob": 0.0104
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " ________",
+          "prob": 0.1141
+        },
+        {
+          "token": " ____",
+          "prob": 0.0946
+        },
+        {
+          "token": " located",
+          "prob": 0.0476
+        },
+        {
+          "token": " what",
+          "prob": 0.0447
+        },
+        {
+          "token": " the",
+          "prob": 0.042
+        }
+      ]
+    },
+    {
+      "layer": 22,
+      "j_lens": [
+        {
+          "token": " Amsterdam",
+          "prob": 0.4838
+        },
+        {
+          "token": " Paris",
+          "prob": 0.2934
+        },
+        {
+          "token": " ____",
+          "prob": 0.1079
+        },
+        {
+          "token": " London",
+          "prob": 0.0841
+        },
+        {
+          "token": " Madrid",
+          "prob": 0.0241
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " what",
+          "prob": 0.2668
+        },
+        {
+          "token": " the",
+          "prob": 0.1045
+        },
+        {
+          "token": " located",
+          "prob": 0.0764
+        },
+        {
+          "token": " called",
+          "prob": 0.0464
+        },
+        {
+          "token": " a",
+          "prob": 0.0361
+        }
+      ]
+    },
+    {
+      "layer": 23,
+      "j_lens": [
+        {
+          "token": " Amsterdam",
+          "prob": 0.3561
+        },
+        {
+          "token": " Paris",
+          "prob": 0.3561
+        },
+        {
+          "token": " London",
+          "prob": 0.1682
+        },
+        {
+          "token": " Madrid",
+          "prob": 0.102
+        },
+        {
+          "token": " Berlin",
+          "prob": 0.0108
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " what",
+          "prob": 0.1215
+        },
+        {
+          "token": " ________",
+          "prob": 0.0835
+        },
+        {
+          "token": " located",
+          "prob": 0.0835
+        },
+        {
+          "token": " called",
+          "prob": 0.0835
+        },
+        {
+          "token": " ____",
+          "prob": 0.0692
+        }
+      ]
+    },
+    {
+      "layer": 24,
+      "j_lens": [
+        {
+          "token": " Paris",
+          "prob": 1.0
+        },
+        {
+          "token": "Paris",
+          "prob": 0.0
+        },
+        {
+          "token": " Madrid",
+          "prob": 0.0
+        },
+        {
+          "token": " London",
+          "prob": 0.0
+        },
+        {
+          "token": " Amsterdam",
+          "prob": 0.0
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " Paris",
+          "prob": 0.7048
+        },
+        {
+          "token": " located",
+          "prob": 0.1573
+        },
+        {
+          "token": " ____",
+          "prob": 0.0188
+        },
+        {
+          "token": " ________",
+          "prob": 0.0166
+        },
+        {
+          "token": " called",
+          "prob": 0.0166
+        }
+      ]
+    },
+    {
+      "layer": 25,
+      "j_lens": [
+        {
+          "token": " Paris",
+          "prob": 1.0
+        },
+        {
+          "token": "Paris",
+          "prob": 0.0
+        },
+        {
+          "token": " Parisian",
+          "prob": 0.0
+        },
+        {
+          "token": " France",
+          "prob": 0.0
+        },
+        {
+          "token": " París",
+          "prob": 0.0
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " Paris",
+          "prob": 0.9967
+        },
+        {
+          "token": "Paris",
+          "prob": 0.0012
+        },
+        {
+          "token": " France",
+          "prob": 0.0008
+        },
+        {
+          "token": " located",
+          "prob": 0.0004
+        },
+        {
+          "token": " French",
+          "prob": 0.0002
+        }
+      ]
+    },
+    {
+      "layer": 26,
+      "j_lens": [
+        {
+          "token": " Paris",
+          "prob": 1.0
+        },
+        {
+          "token": "Paris",
+          "prob": 0.0
+        },
+        {
+          "token": " Parisian",
+          "prob": 0.0
+        },
+        {
+          "token": " France",
+          "prob": 0.0
+        },
+        {
+          "token": " París",
+          "prob": 0.0
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " Paris",
+          "prob": 0.9991
+        },
+        {
+          "token": "Paris",
+          "prob": 0.0006
+        },
+        {
+          "token": " France",
+          "prob": 0.0001
+        },
+        {
+          "token": " London",
+          "prob": 0.0001
+        },
+        {
+          "token": " located",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "layer": 27,
+      "j_lens": [
+        {
+          "token": " Paris",
+          "prob": 1.0
+        },
+        {
+          "token": "Paris",
+          "prob": 0.0
+        },
+        {
+          "token": " Parisian",
+          "prob": 0.0
+        },
+        {
+          "token": " París",
+          "prob": 0.0
+        },
+        {
+          "token": " PARIS",
+          "prob": 0.0
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " Paris",
+          "prob": 0.999
+        },
+        {
+          "token": "Paris",
+          "prob": 0.0007
+        },
+        {
+          "token": " France",
+          "prob": 0.0002
+        },
+        {
+          "token": " located",
+          "prob": 0.0
+        },
+        {
+          "token": " London",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "layer": 28,
+      "j_lens": [
+        {
+          "token": " Paris",
+          "prob": 1.0
+        },
+        {
+          "token": "Paris",
+          "prob": 0.0
+        },
+        {
+          "token": " Parisian",
+          "prob": 0.0
+        },
+        {
+          "token": " París",
+          "prob": 0.0
+        },
+        {
+          "token": " France",
+          "prob": 0.0
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " Paris",
+          "prob": 0.9986
+        },
+        {
+          "token": "Paris",
+          "prob": 0.0012
+        },
+        {
+          "token": " France",
+          "prob": 0.0001
+        },
+        {
+          "token": " located",
+          "prob": 0.0
+        },
+        {
+          "token": " London",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "layer": 29,
+      "j_lens": [
+        {
+          "token": " Paris",
+          "prob": 0.9999
+        },
+        {
+          "token": "Paris",
+          "prob": 0.0
+        },
+        {
+          "token": " Parisian",
+          "prob": 0.0
+        },
+        {
+          "token": " France",
+          "prob": 0.0
+        },
+        {
+          "token": " PARIS",
+          "prob": 0.0
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " Paris",
+          "prob": 0.9987
+        },
+        {
+          "token": "Paris",
+          "prob": 0.0012
+        },
+        {
+          "token": " France",
+          "prob": 0.0001
+        },
+        {
+          "token": " located",
+          "prob": 0.0
+        },
+        {
+          "token": " London",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "layer": 30,
+      "j_lens": [
+        {
+          "token": " Paris",
+          "prob": 0.9999
+        },
+        {
+          "token": "Paris",
+          "prob": 0.0001
+        },
+        {
+          "token": " Parisian",
+          "prob": 0.0
+        },
+        {
+          "token": " France",
+          "prob": 0.0
+        },
+        {
+          "token": " PARIS",
+          "prob": 0.0
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " Paris",
+          "prob": 0.9985
+        },
+        {
+          "token": "Paris",
+          "prob": 0.0013
+        },
+        {
+          "token": " located",
+          "prob": 0.0001
+        },
+        {
+          "token": " France",
+          "prob": 0.0
+        },
+        {
+          "token": "巴黎",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "layer": 31,
+      "j_lens": [
+        {
+          "token": " Paris",
+          "prob": 0.9999
+        },
+        {
+          "token": "Paris",
+          "prob": 0.0001
+        },
+        {
+          "token": " located",
+          "prob": 0.0
+        },
+        {
+          "token": " Parisian",
+          "prob": 0.0
+        },
+        {
+          "token": " France",
+          "prob": 0.0
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " Paris",
+          "prob": 0.9984
+        },
+        {
+          "token": "Paris",
+          "prob": 0.001
+        },
+        {
+          "token": " located",
+          "prob": 0.0003
+        },
+        {
+          "token": " known",
+          "prob": 0.0
+        },
+        {
+          "token": " France",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "layer": 32,
+      "j_lens": [
+        {
+          "token": " Paris",
+          "prob": 0.9947
+        },
+        {
+          "token": " located",
+          "prob": 0.0019
+        },
+        {
+          "token": " known",
+          "prob": 0.0008
+        },
+        {
+          "token": ":",
+          "prob": 0.0003
+        },
+        {
+          "token": " the",
+          "prob": 0.0003
+        }
+      ],
+      "logit_lens": [
+        {
+          "token": " Paris",
+          "prob": 0.8558
+        },
+        {
+          "token": " located",
+          "prob": 0.0426
+        },
+        {
+          "token": " known",
+          "prob": 0.0178
+        },
+        {
+          "token": " a",
+          "prob": 0.0138
+        },
+        {
+          "token": " the",
+          "prob": 0.0108
+        }
+      ]
+    }
+  ],
+  "model_final": [
+    {
+      "token": " Paris",
+      "prob": 0.8027
+    },
+    {
+      "token": " a",
+      "prob": 0.0242
+    },
+    {
+      "token": ":",
+      "prob": 0.0214
+    },
+    {
+      "token": " the",
+      "prob": 0.0189
+    },
+    {
+      "token": " located",
+      "prob": 0.013
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "steering": {
+    "dosis": {
+      "0.25": {
+        "delta": 0.009595761093104227,
+        "cobertura": 0.9999897337352546,
+        "fraccion_del_interruptor": 0.014573396404960111,
+        "guardia_ok": true
+      },
+      "0.5": {
+        "delta": 0.02904248746050235,
+        "cobertura": 0.9999682279744211,
+        "fraccion_del_interruptor": 0.04410777615671792,
+        "guardia_ok": true
+      },
+      "1.0": {
+        "delta": -0.08447998123309661,
+        "cobertura": 0.09940109516416312,
+        "fraccion_del_interruptor": -0.12830251220804703,
+        "guardia_ok": false
+      },
+      "2.0": {
+        "delta": -0.10367182346549138,
+        "cobertura": 0.0014828758743101814,
+        "fraccion_del_interruptor": -0.1574497910825843,
+        "guardia_ok": false
+      }
+    },
+    "nula_p95": 0.0495043712215181,
+    "suficiencia": false
+  },
+  "actuacion": {
+    "efecto_completo": 0.013514702414037516,
+    "efecto_controles": 0.10348943332453903,
+    "caida_piso": 1.1462236470119842,
+    "piso_ok": true,
+    "guardia": {
+      "cobertura": 0.998359364494908,
+      "movimiento_sev0": 0.044059055031077016,
+      "ok": true
+    },
+    "nula_p95": 0.08671392577790075,
+    "senal": true
+  }
+}

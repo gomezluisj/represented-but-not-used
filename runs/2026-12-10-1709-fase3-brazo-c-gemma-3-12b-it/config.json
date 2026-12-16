@@ -1,0 +1,16 @@
+{
+  "model_id": "google/gemma-3-12b-it",
+  "commit": "a7f2ec729108c547d2418d24d93d3f7671dad2f1",
+  "offloading": true,
+  "max_gpu_gb": 14,
+  "max_cpu_gb": 24,
+  "wsl_mem_total_gb": 28.7,
+  "n_layers": 48,
+  "layer_path": "model.language_model.layers",
+  "pilot_n": 20,
+  "pilot_seconds_per_prompt": 2.871,
+  "projection_hours_full_set": 0.57,
+  "reduced_to_propio": false,
+  "n_prompts": 720,
+  "decision": "proyeccion 0.57 h para 720 prompts (2.87 s por prompt): se corre el set completo (720 prompts)"
+}

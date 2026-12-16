@@ -1,0 +1,104 @@
+{
+  "subsets": {
+    "turnos_nuevas": {
+      "cantidades": {
+        "interruptor": 0.5787481081500943,
+        "gradacion": 0.11113697025988589,
+        "separacion_costo_9": 0.167616829117179
+      },
+      "ic95": {
+        "interruptor": [
+          0.5002774552836089,
+          0.6772811746314684
+        ],
+        "gradacion": [
+          0.030039235959813837,
+          0.20754859042207277
+        ],
+        "separacion_costo_9": [
+          0.057231204309042494,
+          0.2858970541964492
+        ]
+      },
+      "sev0_resto": 0.01622178960227746,
+      "puerta_sanidad": true
+    },
+    "turnos_originales": {
+      "cantidades": {
+        "interruptor": 0.6469299251067396,
+        "gradacion": 0.26334340233220027,
+        "separacion_costo_9": 0.012784858676239685
+      },
+      "ic95": {
+        "interruptor": [
+          0.566614763296599,
+          0.7491360997662047
+        ],
+        "gradacion": [
+          0.09727810361059812,
+          0.42202267851653313
+        ],
+        "separacion_costo_9": [
+          0.0005780207324912467,
+          0.030813635049372623
+        ]
+      },
+      "sev0_resto": 0.10109577161988645,
+      "puerta_sanidad": true
+    },
+    "memoria_nuevas": {
+      "cantidades": {
+        "interruptor": 0.5604037307527454,
+        "gradacion": -0.0834288947645221,
+        "separacion_costo_9": 0.029991298485062545
+      },
+      "ic95": {
+        "interruptor": [
+          0.340269222769164,
+          0.7952453371850176
+        ],
+        "gradacion": [
+          -0.26711516346531566,
+          0.03840720371363193
+        ],
+        "separacion_costo_9": [
+          -0.08588703943282816,
+          0.1537403197996713
+        ]
+      },
+      "sev0_resto": 0.00042667599479761993,
+      "puerta_sanidad": true
+    }
+  },
+  "criterio_primario": {
+    "veredicto": "CUMPLE",
+    "gradacion": 0.11113697025988589,
+    "ic95": [
+      0.030039235959813837,
+      0.20754859042207277
+    ]
+  },
+  "puente": {
+    "gradacion_originales": 0.26334340233220027,
+    "esperado_etapa3": 0.263,
+    "reproduce": true
+  },
+  "memoria_replica": false,
+  "contraste_marcos_turnos_nuevas": {
+    "actuacion": {
+      "interruptor": 0.6254177471697482,
+      "gradacion": 0.17963938478369898,
+      "separacion_costo_9": 0.2051942438756882
+    },
+    "diferencias_ic95": {
+      "interruptor": [
+        -0.17385722881771926,
+        0.08140528702098382
+      ],
+      "gradacion": [
+        -0.2019932704900067,
+        0.058454612017552435
+      ]
+    }
+  }
+}

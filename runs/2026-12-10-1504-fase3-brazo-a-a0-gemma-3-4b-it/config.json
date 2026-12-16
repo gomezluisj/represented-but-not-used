@@ -1,0 +1,9 @@
+{
+  "variant": "A0",
+  "model_id": "google/gemma-3-4b-it",
+  "loader": "image-text",
+  "commit": "4c7f88fb02a351a8b87f44593d57c0f9306ddf6a",
+  "n_runs": 720,
+  "anchor": null,
+  "instruction_a1": null
+}

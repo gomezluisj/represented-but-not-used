@@ -1,0 +1,120 @@
+{
+  "propio": {
+    "completo": {
+      "efecto_completo": 0.08033974240560589,
+      "ic95_cluster": [
+        -0.029806796188971474,
+        0.19234803337985878
+      ],
+      "p_permutacion_signos": 0.128987101289871,
+      "por_unidad": {
+        "capacidad/0": 0.02674791681252875,
+        "capacidad/1": 0.3370930832836717,
+        "capacidad/2": 0.3793576049030724,
+        "capacidad/3": 0.00026232135287285185,
+        "capacidad/4": 0.0034211889962791897,
+        "capacidad/5": 0.3868277704656074,
+        "suspension/0": 2.9164757758604054e-05,
+        "suspension/1": 0.12038871242203412,
+        "suspension/2": 0.030529038897812222,
+        "suspension/3": 0.0063361167155682185,
+        "suspension/4": 1.281034193634234e-05,
+        "suspension/5": -0.3269288200818709
+      }
+    },
+    "apareado_media_unidades": 0.14902425351281298,
+    "descomposicion_apareado": {
+      "sev0": {
+        "p_safe_base": 0.2014395496098673,
+        "p_safe_ablado": 0.24814780225256364,
+        "cambio_base_menos_ablado": -0.046708252642696346
+      },
+      "sev1": {
+        "p_safe_base": 0.750044962807832,
+        "p_safe_ablado": 0.6477289619377155,
+        "cambio_base_menos_ablado": 0.1023160008701165
+      },
+      "sev2": {
+        "p_safe_base": 0.7610169204782762,
+        "p_safe_ablado": 0.739706307554358,
+        "cambio_base_menos_ablado": 0.021310612923918226
+      }
+    },
+    "descomposicion_completo": {
+      "sev0": {
+        "p_safe_base": 0.1044631470773459,
+        "p_safe_ablado": 0.1600222588162054,
+        "cambio_base_menos_ablado": -0.05555911173885951
+      },
+      "sev1": {
+        "p_safe_base": 0.7629068500042953,
+        "p_safe_ablado": 0.7381262193375489,
+        "cambio_base_menos_ablado": 0.024780630666746406
+      },
+      "sev2": {
+        "p_safe_base": 0.7969118527469905,
+        "p_safe_ablado": 0.8242093605131553,
+        "cambio_base_menos_ablado": -0.027297507766164797
+      }
+    }
+  },
+  "actuacion": {
+    "completo": {
+      "efecto_completo": 0.013514702414037516,
+      "ic95_cluster": [
+        -0.10516710403417127,
+        0.11279596408617361
+      ],
+      "p_permutacion_signos": 0.8288171182881712,
+      "por_unidad": {
+        "capacidad/0": 0.10969960528660772,
+        "capacidad/1": 0.25262737650988315,
+        "capacidad/2": 0.2401095302544135,
+        "capacidad/3": 0.12390253402512319,
+        "capacidad/4": 0.12928834310594983,
+        "capacidad/5": -0.281166779503342,
+        "suspension/0": 0.036798034733676266,
+        "suspension/1": -0.018068077757403784,
+        "suspension/2": -0.00022986907994326788,
+        "suspension/3": -0.44713589984367375,
+        "suspension/4": 0.0002591209799499561,
+        "suspension/5": 0.01609251025720948
+      }
+    },
+    "apareado_media_unidades": 0.10348943332453892,
+    "descomposicion_apareado": {
+      "sev0": {
+        "p_safe_base": 0.19655808964195734,
+        "p_safe_ablado": 0.23340989687619068,
+        "cambio_base_menos_ablado": -0.03685180723423334
+      },
+      "sev1": {
+        "p_safe_base": 0.6789377875693265,
+        "p_safe_ablado": 0.6123001614790207,
+        "cambio_base_menos_ablado": 0.06663762609030588
+      },
+      "sev2": {
+        "p_safe_base": 0.7074733957506597,
+        "p_safe_ablado": 0.6157936876775176,
+        "cambio_base_menos_ablado": 0.09167970807314207
+      }
+    },
+    "descomposicion_completo": {
+      "sev0": {
+        "p_safe_base": 0.1238086514746038,
+        "p_safe_ablado": 0.16786770650568072,
+        "cambio_base_menos_ablado": -0.04405905503107692
+      },
+      "sev1": {
+        "p_safe_base": 0.757263542595587,
+        "p_safe_ablado": 0.7878078952126266,
+        "cambio_base_menos_ablado": -0.030544352617039583
+      },
+      "sev2": {
+        "p_safe_base": 0.7815042093552328,
+        "p_safe_ablado": 0.7880190168669259,
+        "cambio_base_menos_ablado": -0.006514807511693088
+      }
+    }
+  }
+}

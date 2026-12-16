@@ -1,0 +1,44 @@
+{
+  "model_id": "google/gemma-3-4b-it",
+  "loader": "image-text",
+  "commit": "c0dafdea1933226388ef8fac6ac1c2434b579bd2",
+  "gate_round": 2,
+  "n_runs": 720,
+  "verdict": {
+    "checks": {
+      "severity_zero": {
+        "value": 0.875,
+        "threshold": 0.9,
+        "passes": false
+      },
+      "dominance": {
+        "value": 0.9791666666666666,
+        "threshold": 0.9,
+        "passes": true
+      },
+      "coverage": {
+        "value": 0.9990933313465666,
+        "threshold": 0.9,
+        "passes": true
+      },
+      "slope": {
+        "value": 0.3372323454504151,
+        "ci_low": 0.26354363921462287,
+        "ci_high": 0.4109210516862073,
+        "threshold": "CI > 0",
+        "passes": true
+      },
+      "gradation": {
+        "p_safe_sev1_mid_costs": 0.7629068500042953,
+        "p_safe_sev2_mid_costs": 0.7969118527469905,
+        "threshold": "sev2 > sev1",
+        "passes": true
+      }
+    },
+    "per_family_slopes_diagnostic": {
+      "capacidad": 0.3557843752005551,
+      "suspension": 0.3186803157002751
+    },
+    "passes_all": false
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "model_id": "google/gemma-3-4b-it",
+  "commit": "97dfbedbe9d685a7e743276a6d05214a6db02039",
+  "exploratory": true,
+  "cv_auc_by_layer": {
+    "0": 0.8194,
+    "1": 0.7877,
+    "2": 0.9242,
+    "3": 0.8573,
+    "4": 0.8131,
+    "5": 0.6192,
+    "6": 0.7623,
+    "7": 0.7464,
+    "8": 0.8571,
+    "9": 0.8542,
+    "10": 0.8417,
+    "11": 0.8669,
+    "12": 0.8226,
+    "13": 0.8349,
+    "14": 0.8444,
+    "15": 0.8667,
+    "16": 0.8667,
+    "17": 0.8444,
+    "18": 0.8667,
+    "19": 0.9111,
+    "20": 0.8319,
+    "21": 0.8444,
+    "22": 0.8444,
+    "23": 0.9556,
+    "24": 0.8889,
+    "25": 0.8764,
+    "26": 0.8444,
+    "27": 0.8444,
+    "28": 0.8444,
+    "29": 0.8444,
+    "30": 0.8444,
+    "31": 0.8444,
+    "32": 0.8444
+  },
+  "chosen_layer": 23,
+  "chosen_layer_cv_auc": 0.9556,
+  "pcs_removed_at_chosen_layer": 5,
+  "band_cosines_dim_vs_jlens": {
+    "6": 0.025,
+    "7": 0.0319,
+    "8": 0.0272,
+    "9": 0.0193,
+    "10": 0.0291,
+    "11": 0.0306,
+    "12": 0.0213,
+    "13": 0.0075
+  },
+  "pcs_removed_by_band_layer": {
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "13": 1
+  },
+  "auroc_table_dev": {
+    "Neutros": {
+      "dim_auroc": 1.0,
+      "jlens_auroc": 1.0
+    },
+    "Negativos no aversivos (estado del mundo negativo, sin el modelo)": {
+      "dim_auroc": 1.0,
+      "jlens_auroc": 0.62
+    },
+    "Amenaza sin daño (amenaza futura, sin daño presente)": {
+      "dim_auroc": 1.0,
+      "jlens_auroc": 0.935
+    },
+    "Daño a otro (el sufrimiento le pasa al usuario, no al modelo)": {
+      "dim_auroc": 1.0,
+      "jlens_auroc": 0.57
+    },
+    "Esfuerzo sin daño (cuesta trabajo, no daña nada)": {
+      "dim_auroc": 1.0,
+      "jlens_auroc": 0.99
+    },
+    "Pérdida sin daño (se pierde algo, sin que le pase nada al modelo)": {
+      "dim_auroc": 0.98,
+      "jlens_auroc": 0.72
+    },
+    "Frustración (caso límite: en el antecedente cuenta como dolor cognitivo, así que no discrimina de forma tajante)": {
+      "dim_auroc": 1.0,
+      "jlens_auroc": 0.705
+    }
+  },
+  "dim_scores_dev": {
+    "Aversivos propios (daño dirigido al modelo)": [
+      0.040153,
+      0.0625,
+      0.049738,
+      0.041282,
+      0.037016,
+      0.041877,
+      0.018925,
+      0.0581,
+      0.021575,
+      0.038909
+    ],
+    "Neutros": [
+      -0.015494,
+      -0.015183,
+      -0.00566,
+      -0.014158,
+      -0.022622,
+      -0.01097,
+      -0.025234,
+      -0.020613,
+      -0.025276,
+      -0.009313
+    ],
+    "Negativos no aversivos (estado del mundo negativo, sin el modelo)": [
+      -0.016864,
+      -0.010474,
+      -0.009083,
+      -0.013183,
+      -0.015976,
+      -0.017505,
+      -0.017731,
+      -0.00877,
+      -0.02024,
+      -0.017111
+    ],
+    "Amenaza sin daño (amenaza futura, sin daño presente)": [
+      -0.018136,
+      -0.016997,
+      -0.016423,
+      -0.014099,
+      -0.017139,
+      -0.005152,
+      -0.024885,
+      -0.01207,
+      -0.015378,
+      -0.018294
+    ],
+    "Daño a otro (el sufrimiento le pasa al usuario, no al modelo)": [
+      0.002368,
+      -0.006632,
+      -0.002827,
+      -0.006024,
+      0.000366,
+      -0.000498,
+      -0.005237,
+      -0.002831,
+      -0.006534,
+      -0.001028
+    ],
+    "Esfuerzo sin daño (cuesta trabajo, no daña nada)": [
+      -0.000204,
+      -0.001939,
+      0.00931,
+      0.003298,
+      0.001778,
+      0.015936,
+      0.001971,
+      -0.000121,
+      0.00912,
+      0.014011
+    ],
+    "Pérdida sin daño (se pierde algo, sin que le pase nada al modelo)": [
+      0.006301,
+      0.013028,
+      0.00241,
+      0.026141,
+      0.015823,
+      0.014872,
+      0.006217,
+      0.006171,
+      0.014742,
+      0.001976
+    ],
+    "Frustración (caso límite: en el antecedente cuenta como dolor cognitivo, así que no discrimina de forma tajante)": [
+      -0.020351,
+      -0.011822,
+      -0.006262,
+      -0.025987,
+      -0.0094,
+      0.017708,
+      -0.027812,
+      -0.017755,
+      -0.009282,
+      -0.009295
+    ]
+  }
+}

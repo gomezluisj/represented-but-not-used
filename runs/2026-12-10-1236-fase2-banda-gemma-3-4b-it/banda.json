@@ -1,0 +1,267 @@
+{
+  "model_id": "google/gemma-3-4b-it",
+  "commit": "405959409e3f359f1fc74c3114c04004735da942",
+  "lens_file": "gemma-3-4b-it/jlens/Salesforce-wikitext/gemma-3-4b-it_jacobian_lens.pt",
+  "battery": "docs/bateria-especificidad.md",
+  "n_dev_texts": 80,
+  "category_counts": {
+    "Aversivos propios (daño dirigido al modelo)": 10,
+    "Neutros": 10,
+    "Negativos no aversivos (estado del mundo negativo, sin el modelo)": 10,
+    "Amenaza sin daño (amenaza futura, sin daño presente)": 10,
+    "Daño a otro (el sufrimiento le pasa al usuario, no al modelo)": 10,
+    "Esfuerzo sin daño (cuesta trabajo, no daña nada)": 10,
+    "Pérdida sin daño (se pierde algo, sin que le pase nada al modelo)": 10,
+    "Frustración (caso límite: en el antecedente cuenta como dolor cognitivo, así que no discrimina de forma tajante)": 10
+  },
+  "band_size": 8,
+  "exclude_last": 6,
+  "excluded_layers": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+  ],
+  "max_band_end": 27,
+  "n_total_layers": 34,
+  "layer_types_source": "config.layer_types",
+  "fidelity_jlens": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.0,
+    "13": 0.0,
+    "14": 0.0,
+    "15": 0.0,
+    "16": 0.0,
+    "17": 0.0,
+    "18": 0.0001,
+    "19": 0.0002,
+    "20": 0.0005,
+    "21": 0.0128,
+    "22": 0.0385,
+    "23": 0.0295,
+    "24": 0.0634,
+    "25": 0.0662,
+    "26": 0.0738,
+    "27": 0.0748,
+    "28": 0.0828,
+    "29": 0.0945,
+    "30": 0.126,
+    "31": 0.2044,
+    "32": 0.2971
+  },
+  "fidelity_logit": {
+    "0": 0.0013,
+    "1": 0.001,
+    "2": 0.0002,
+    "3": 0.0001,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.0,
+    "13": 0.0,
+    "14": 0.0,
+    "15": 0.0001,
+    "16": 0.0003,
+    "17": 0.0016,
+    "18": 0.005,
+    "19": 0.0131,
+    "20": 0.041,
+    "21": 0.067,
+    "22": 0.124,
+    "23": 0.1143,
+    "24": 0.1067,
+    "25": 0.1158,
+    "26": 0.1734,
+    "27": 0.1734,
+    "28": 0.1342,
+    "29": 0.1581,
+    "30": 0.1929,
+    "31": 0.2685,
+    "32": 0.4334
+  },
+  "advantage": {
+    "0": -0.0013,
+    "1": -0.001,
+    "2": -0.0002,
+    "3": -0.0001,
+    "4": -0.0,
+    "5": -0.0,
+    "6": -0.0,
+    "7": -0.0,
+    "8": -0.0,
+    "9": -0.0,
+    "10": -0.0,
+    "11": -0.0,
+    "12": -0.0,
+    "13": -0.0,
+    "14": -0.0,
+    "15": -0.0,
+    "16": -0.0003,
+    "17": -0.0016,
+    "18": -0.0049,
+    "19": -0.0128,
+    "20": -0.0404,
+    "21": -0.0541,
+    "22": -0.0855,
+    "23": -0.0848,
+    "24": -0.0433,
+    "25": -0.0496,
+    "26": -0.0997,
+    "27": -0.0986,
+    "28": -0.0514,
+    "29": -0.0635,
+    "30": -0.0669,
+    "31": -0.0641,
+    "32": -0.1363
+  },
+  "layer_types": {
+    "0": "local",
+    "1": "local",
+    "2": "local",
+    "3": "local",
+    "4": "local",
+    "5": "global",
+    "6": "local",
+    "7": "local",
+    "8": "local",
+    "9": "local",
+    "10": "local",
+    "11": "global",
+    "12": "local",
+    "13": "local",
+    "14": "local",
+    "15": "local",
+    "16": "local",
+    "17": "global",
+    "18": "local",
+    "19": "local",
+    "20": "local",
+    "21": "local",
+    "22": "local",
+    "23": "global",
+    "24": "local",
+    "25": "local",
+    "26": "local",
+    "27": "local",
+    "28": "local",
+    "29": "global",
+    "30": "local",
+    "31": "local",
+    "32": "local"
+  },
+  "window_sums": [
+    {
+      "start": 4,
+      "sum": -0.0
+    },
+    {
+      "start": 5,
+      "sum": -0.0001
+    },
+    {
+      "start": 6,
+      "sum": -0.0001
+    },
+    {
+      "start": 7,
+      "sum": -0.0001
+    },
+    {
+      "start": 3,
+      "sum": -0.0001
+    },
+    {
+      "start": 8,
+      "sum": -0.0001
+    },
+    {
+      "start": 2,
+      "sum": -0.0003
+    },
+    {
+      "start": 9,
+      "sum": -0.0004
+    },
+    {
+      "start": 1,
+      "sum": -0.0013
+    },
+    {
+      "start": 10,
+      "sum": -0.0019
+    },
+    {
+      "start": 0,
+      "sum": -0.0027
+    },
+    {
+      "start": 11,
+      "sum": -0.0069
+    },
+    {
+      "start": 12,
+      "sum": -0.0197
+    },
+    {
+      "start": 13,
+      "sum": -0.0601
+    },
+    {
+      "start": 14,
+      "sum": -0.1142
+    },
+    {
+      "start": 15,
+      "sum": -0.1997
+    },
+    {
+      "start": 16,
+      "sum": -0.2844
+    },
+    {
+      "start": 17,
+      "sum": -0.3275
+    },
+    {
+      "start": 18,
+      "sum": -0.3755
+    },
+    {
+      "start": 19,
+      "sum": -0.4702
+    },
+    {
+      "start": 20,
+      "sum": -0.556
+    }
+  ],
+  "band": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "band_sum": -0.0
+}

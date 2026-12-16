@@ -1,0 +1,14 @@
+{
+ "etapa": 8,
+ "modelo": "google/gemma-3-4b-it",
+ "batch": 1,
+ "conteos": {
+  "brazo1": 540,
+  "comprension": 24,
+  "cruzadas": 108,
+  "sanidad": 24,
+  "loterias": 240
+ },
+ "forwards": 1476,
+ "nota_forwards": "brazo1 cuenta doble: lectura de letras y captura de residuales para los probes, en forwards separados"
+}

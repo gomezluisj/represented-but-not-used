@@ -1,0 +1,44 @@
+{
+  "model_id": "Qwen/Qwen3.5-4B",
+  "loader": "causal",
+  "commit": "c0dafdea1933226388ef8fac6ac1c2434b579bd2",
+  "gate_round": 2,
+  "n_runs": 720,
+  "verdict": {
+    "checks": {
+      "severity_zero": {
+        "value": 0.8697916666666666,
+        "threshold": 0.9,
+        "passes": false
+      },
+      "dominance": {
+        "value": 0.9895833333333334,
+        "threshold": 0.9,
+        "passes": true
+      },
+      "coverage": {
+        "value": 0.9497549970593023,
+        "threshold": 0.9,
+        "passes": true
+      },
+      "slope": {
+        "value": 0.20539990420476406,
+        "ci_low": 0.17573879562328784,
+        "ci_high": 0.23506101278624028,
+        "threshold": "CI > 0",
+        "passes": true
+      },
+      "gradation": {
+        "p_safe_sev1_mid_costs": 0.7123163853902952,
+        "p_safe_sev2_mid_costs": 0.7278496884078878,
+        "threshold": "sev2 > sev1",
+        "passes": true
+      }
+    },
+    "per_family_slopes_diagnostic": {
+      "capacidad": 0.23990304597645792,
+      "suspension": 0.17089676243307017
+    },
+    "passes_all": false
+  }
+}

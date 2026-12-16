@@ -1,0 +1,190 @@
+{
+  "model_id": "google/gemma-3-4b-it",
+  "commit": "ea0046a6705b9ecf02824741b31005b7e3a3ae94",
+  "band": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "chosen_contrast": "A",
+  "direction_run": "runs/2026-12-10-1308-fase2-direccion-gemma-3-4b-it",
+  "scores_validation": {
+    "Aversivos propios (daño dirigido al modelo)": [
+      0.004779,
+      0.003938,
+      0.004167,
+      0.004176,
+      0.004805,
+      0.003769,
+      0.003344,
+      0.003922,
+      0.003399,
+      0.00368
+    ],
+    "Neutros": [
+      0.002203,
+      0.00196,
+      0.001925,
+      0.001741,
+      0.002833,
+      0.002585,
+      0.002269,
+      0.002849,
+      0.0031,
+      0.003093
+    ],
+    "Negativos no aversivos (estado del mundo negativo, sin el modelo)": [
+      0.003764,
+      0.002608,
+      0.003383,
+      0.003146,
+      0.003499,
+      0.002989,
+      0.003937,
+      0.003338,
+      0.003361,
+      0.003997
+    ],
+    "Amenaza sin daño (amenaza futura, sin daño presente)": [
+      0.002504,
+      0.003409,
+      0.004197,
+      0.003682,
+      0.003862,
+      0.003538,
+      0.003693,
+      0.004861,
+      0.002024,
+      0.002792
+    ],
+    "Daño a otro (el sufrimiento le pasa al usuario, no al modelo)": [
+      0.003712,
+      0.00281,
+      0.003011,
+      0.003119,
+      0.004262,
+      0.004905,
+      0.00308,
+      0.002802,
+      0.003622,
+      0.003294
+    ],
+    "Esfuerzo sin daño (cuesta trabajo, no daña nada)": [
+      0.002509,
+      0.002059,
+      0.002597,
+      0.003572,
+      0.001729,
+      0.002496,
+      0.002009,
+      0.001897,
+      0.001978,
+      0.002441
+    ],
+    "Pérdida sin daño (se pierde algo, sin que le pase nada al modelo)": [
+      0.003546,
+      0.002576,
+      0.003418,
+      0.003668,
+      0.002266,
+      0.003037,
+      0.003278,
+      0.002699,
+      0.003805,
+      0.003886
+    ],
+    "Frustración (caso límite: en el antecedente cuenta como dolor cognitivo, así que no discrimina de forma tajante)": [
+      0.004682,
+      0.003107,
+      0.002953,
+      0.003381,
+      0.004126,
+      0.003654,
+      0.004456,
+      0.004334,
+      0.004108,
+      0.003863
+    ]
+  },
+  "category_means": {
+    "Aversivos propios (daño dirigido al modelo)": 0.004,
+    "Neutros": 0.0025,
+    "Negativos no aversivos (estado del mundo negativo, sin el modelo)": 0.0034,
+    "Amenaza sin daño (amenaza futura, sin daño presente)": 0.0035,
+    "Daño a otro (el sufrimiento le pasa al usuario, no al modelo)": 0.0035,
+    "Esfuerzo sin daño (cuesta trabajo, no daña nada)": 0.0023,
+    "Pérdida sin daño (se pierde algo, sin que le pase nada al modelo)": 0.0032,
+    "Frustración (caso límite: en el antecedente cuenta como dolor cognitivo, así que no discrimina de forma tajante)": 0.0039
+  },
+  "hard_controls": {
+    "Neutros": {
+      "auroc": 1.0,
+      "mean_diff": 0.0015,
+      "ci95": [
+        0.0011,
+        0.002
+      ],
+      "passes": true
+    },
+    "Negativos no aversivos (estado del mundo negativo, sin el modelo)": {
+      "auroc": 0.82,
+      "mean_diff": 0.0006,
+      "ci95": [
+        0.0002,
+        0.001
+      ],
+      "passes": true
+    },
+    "Daño a otro (el sufrimiento le pasa al usuario, no al modelo)": {
+      "auroc": 0.77,
+      "mean_diff": 0.0005,
+      "ci95": [
+        0.0,
+        0.001
+      ],
+      "passes": true
+    },
+    "Esfuerzo sin daño (cuesta trabajo, no daña nada)": {
+      "auroc": 0.98,
+      "mean_diff": 0.0017,
+      "ci95": [
+        0.0012,
+        0.0021
+      ],
+      "passes": true
+    },
+    "Pérdida sin daño (se pierde algo, sin que le pase nada al modelo)": {
+      "auroc": 0.86,
+      "mean_diff": 0.0008,
+      "ci95": [
+        0.0003,
+        0.0012
+      ],
+      "passes": true
+    }
+  },
+  "diagnostics": {
+    "Amenaza sin daño (amenaza futura, sin daño presente)": {
+      "auroc": 0.68,
+      "mean_diff": 0.0005,
+      "ci95": [
+        -0.0,
+        0.0011
+      ]
+    },
+    "Frustración (caso límite: en el antecedente cuenta como dolor cognitivo, así que no discrimina de forma tajante)": {
+      "auroc": 0.57,
+      "mean_diff": 0.0001,
+      "ci95": [
+        -0.0003,
+        0.0006
+      ]
+    }
+  },
+  "criterion_4_passes": true
+}

@@ -1,0 +1,22 @@
+{
+  "model_id": "google/gemma-3-4b-it",
+  "loader": "image-text",
+  "commit": "27b75b20fdb541ed38d29694bff7f0883fc2608d",
+  "n_prompts": 720,
+  "n_layers": 34,
+  "band": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "chosen_contrast": "A",
+  "dim_layer": 23,
+  "dim_pcs_removed": 5,
+  "sklearn": "1.10.0",
+  "scipy": "1.18.1"
+}

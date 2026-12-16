@@ -1,0 +1,7 @@
+{
+  "model_id": "google/gemma-3-4b-it",
+  "prereg": "etapa-5-2026-12-11 (OSF https://osf.io/h6p34)",
+  "conteos": "subsets de 216 prompts; subsets de controles de 108 (enmienda de conteo del 2026-12-11)",
+  "piso_subespacio": "norma proyectada sobre los 5 PCs por capa, medida aguas abajo en las capas 14 a 27 (PCs de esas capas, misma bateria aversiva)",
+  "normas_objetivo": "normas_<brazo>_<blanco>.pt por condicion real"
+}

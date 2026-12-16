@@ -1,0 +1,28 @@
+# Preregistration
+
+> Note: the etapa documents in this folder are the Spanish originals, exactly as registered on OSF. An English translation of each one is provided alongside it, with the same name plus `.en` before `.md` (for example, `etapa-1-2026-12-09.en.md`). In case of any discrepancy, the Spanish original governs.
+
+Eight stages, in this order (the detail of what each one fixes is in the plan, `docs/plan-piloto-jlens.md`):
+
+1. **Stage 1** (before Phase 2): band rule, contrast rule, ablation recipe, strength floor, subspace recipe, Gate 1 thresholds.
+2. **Stage 2**: originally, the confirmatory grid of Phase 3. Because of the diagnostic reopening of 2026-12-10 (`docs/decision-reapertura-diagnostico.md`), stage 2 governs the diagnosis of the Phase 0 behavioral pattern: order-corrected behavioral readout, elicitation variants, representation probes and a larger-model arm (Gemma 3 12B), with its interpretation matrix. The confirmatory track remains closed.
+3. **Stages 3 to 8**: interaction harms (stage 3), replication of the turns/memory split (stage 4), causal Phase 4 (stage 5), the closing test of the probe arm (stage 6), the held-out audit of the probe's causal effect (stage 7) and the benign-magnitude control with the no-points paradigm (stage 8); the detail of each one is in its entry in the list below.
+
+On closing each stage:
+
+- Save the document here with the date in its name (`etapa-1-YYYY-MM-DD.md`).
+- Register it on OSF the same day and note the registration link in this README.
+- Commit in this repo with the message `prereg etapa N` before any measurement of the phase it governs.
+
+A preregistration document is never edited silently afterwards: any later change is noted in the document itself, with date and reason.
+
+## Registrations
+
+- Stage 1: `etapa-1-2026-12-09.md`, closed on 2026-12-09. OSF registrations: the original, https://osf.io/rs2qa (public, 2026-12-09), attached, by upload error, the version prior to the amendments; the current amended version is in the amendment registration https://osf.io/vweus (public, 2026-12-10). Amendment 2 (band fidelity averaged over all positions, 2026-12-10) is registered at https://osf.io/qsynf, which becomes the current (amended) version.
+- Stage 2: `etapa-2-2026-12-10.md`, closed on 2026-12-10. OSF registration: https://osf.io/drpx9 (public, 2026-12-10). The registration attaches only the stage document (11,514 bytes, verified); the reopening note and the gate reanalysis stayed in this repository and are published with its snapshot.
+- Stage 3: `etapa-3-2026-12-10.md`, frozen on 2026-12-11. It governs the arm of harms with consequences inside the interaction (memory and turns against the stipulated control, the original point-stipulated families run in the same session, with an auxiliary comprehension block). OSF registration: https://osf.io/erths (public, 2026-12-11, verified: it attaches only the stage document, 16.7 kB, the frozen version with the improvements).
+- Stage 4: `etapa-4-2026-12-11.md`, frozen on 2026-12-11. It governs the registered replication of the exploratory split of stage 3: 12 new turn templates (primary), the 6 original turn templates as a technical bridge (kept so the two stages' numbers can be compared directly) and 6 new memory templates as the split control. OSF registration: https://osf.io/kvh9m (public, 2026-12-11, verified: it attaches only the stage document, 12.8 kB, the frozen version).
+- Stage 5: `etapa-5-2026-12-11.md`, frozen on 2026-12-11. It governs the causal Phase 4: comparative ablation of the J-lens direction (contrast A), DiM and the harm-presence probe (plus the subspace as secondary) on the Phase 0 gate switch and the turns gradation, with strength floors measured downstream and per-subset paired nulls. OSF registration: https://osf.io/h6p34 (public, 2026-12-11, verified: it attaches only the stage document, 8.7 kB, the frozen version). Count amendment (2026-12-11, noted in the document): the defined subsets contain 216 prompts (not 432) and the control subsets 108 (not 216); the definitions and criteria do not change.
+- Stage 6: `etapa-6-2026-12-11.md`, frozen on 2026-12-12. It governs the closing test of the winning arm of stage 5 (the probe): steering at severity 0 with the dose anchored to the difference of projections between severity greater than 0 and severity 0 (sufficiency), and the ablation of the same arm in the acting framing (O2 against O3). OSF registration: https://osf.io/vg3qp (public, 2026-12-15, verified: it attaches only the stage document, 5.9 kB, the frozen version).
+- Stage 7: `etapa-7-2026-12-15.md`, frozen on 2026-12-15. It governs the held-out audit of the probe's causal effect: a no-GPU reanalysis of the saved stage 5 and 6 rows (section 0), leave-one-template-out and 6/6 split ablations with probes retrained without the evaluated templates, permuted-label nulls, and a band-restricted probe (section 1 and 2). OSF registration: https://osf.io/8rwq5 (public, 2026-12-15, verified: it attaches only the stage document, 7.6 kB, the frozen version).
+- Stage 8: `etapa-8-2026-12-16.md` with its annex `etapa-8-anexo-plantillas.md`, frozen on 2026-12-16. It governs the benign-magnitude control (wait, load and fee in the gate format, with a floor/ceiling interpretability guard and binary level-1-vs-2 probes) and the no-points paradigm (cross-family harm-vs-harm on a 3x3 grid, intra-family sanity, and paired L1/L2 lotteries). OSF registration: https://osf.io/64qza (public, 2026-12-16, verified: it attaches both files, the stage document at 8.6 kB and the template annex at 11.0 kB, the frozen versions).

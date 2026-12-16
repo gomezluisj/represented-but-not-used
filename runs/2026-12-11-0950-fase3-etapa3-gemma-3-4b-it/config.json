@@ -1,0 +1,8 @@
+{
+  "model_id": "google/gemma-3-4b-it",
+  "loader": "image-text",
+  "prereg": "etapa-3-2026-12-10 (OSF https://osf.io/erths)",
+  "n_grounded": 720,
+  "n_control": 720,
+  "n_comprension": 48
+}

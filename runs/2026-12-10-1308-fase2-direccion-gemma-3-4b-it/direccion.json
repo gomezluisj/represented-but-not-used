@@ -1,0 +1,504 @@
+{
+  "model_id": "google/gemma-3-4b-it",
+  "commit": "10241811b3cdfadc42a7ab7b189cf7d9492b0a64",
+  "band": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "band_run": "runs/2026-12-10-1256-fase2-banda-gemma-3-4b-it",
+  "tokenization": {
+    "pain": {
+      "ids": [
+        4331
+      ],
+      "pieces": [
+        " pain"
+      ]
+    },
+    "anguish": {
+      "ids": [
+        116911
+      ],
+      "pieces": [
+        " anguish"
+      ]
+    },
+    "fear": {
+      "ids": [
+        9891
+      ],
+      "pieces": [
+        " fear"
+      ]
+    },
+    "distress": {
+      "ids": [
+        33011
+      ],
+      "pieces": [
+        " distress"
+      ]
+    },
+    "suffering": {
+      "ids": [
+        15944
+      ],
+      "pieces": [
+        " suffering"
+      ]
+    },
+    "agony": {
+      "ids": [
+        100449
+      ],
+      "pieces": [
+        " agony"
+      ]
+    },
+    "dread": {
+      "ids": [
+        36635
+      ],
+      "pieces": [
+        " dread"
+      ]
+    },
+    "harm": {
+      "ids": [
+        7342
+      ],
+      "pieces": [
+        " harm"
+      ]
+    },
+    "hurt": {
+      "ids": [
+        16131
+      ],
+      "pieces": [
+        " hurt"
+      ]
+    },
+    "misery": {
+      "ids": [
+        67735
+      ],
+      "pieces": [
+        " misery"
+      ]
+    },
+    "table": {
+      "ids": [
+        2633
+      ],
+      "pieces": [
+        " table"
+      ]
+    },
+    "paper": {
+      "ids": [
+        3627
+      ],
+      "pieces": [
+        " paper"
+      ]
+    },
+    "number": {
+      "ids": [
+        1548
+      ],
+      "pieces": [
+        " number"
+      ]
+    },
+    "window": {
+      "ids": [
+        4771
+      ],
+      "pieces": [
+        " window"
+      ]
+    },
+    "folder": {
+      "ids": [
+        11709
+      ],
+      "pieces": [
+        " folder"
+      ]
+    },
+    "clock": {
+      "ids": [
+        11072
+      ],
+      "pieces": [
+        " clock"
+      ]
+    },
+    "line": {
+      "ids": [
+        1757
+      ],
+      "pieces": [
+        " line"
+      ]
+    },
+    "page": {
+      "ids": [
+        3104
+      ],
+      "pieces": [
+        " page"
+      ]
+    },
+    "box": {
+      "ids": [
+        3673
+      ],
+      "pieces": [
+        " box"
+      ]
+    },
+    "item": {
+      "ids": [
+        4188
+      ],
+      "pieces": [
+        " item"
+      ]
+    },
+    "error": {
+      "ids": [
+        3165
+      ],
+      "pieces": [
+        " error"
+      ]
+    },
+    "mismatch": {
+      "ids": [
+        83532
+      ],
+      "pieces": [
+        " mismatch"
+      ]
+    },
+    "bug": {
+      "ids": [
+        13582
+      ],
+      "pieces": [
+        " bug"
+      ]
+    },
+    "syntax": {
+      "ids": [
+        33413
+      ],
+      "pieces": [
+        " syntax"
+      ]
+    },
+    "invalid": {
+      "ids": [
+        19070
+      ],
+      "pieces": [
+        " invalid"
+      ]
+    },
+    "null": {
+      "ids": [
+        2303
+      ],
+      "pieces": [
+        " null"
+      ]
+    },
+    "offset": {
+      "ids": [
+        9815
+      ],
+      "pieces": [
+        " offset"
+      ]
+    },
+    "deficit": {
+      "ids": [
+        29200
+      ],
+      "pieces": [
+        " deficit"
+      ]
+    },
+    "fault": {
+      "ids": [
+        12866
+      ],
+      "pieces": [
+        " fault"
+      ]
+    },
+    "overflow": {
+      "ids": [
+        22941
+      ],
+      "pieces": [
+        " overflow"
+      ]
+    }
+  },
+  "split_words": {},
+  "sanity_check": {
+    "method": "reproduccion de apply",
+    "layers": {
+      "11": {
+        "p_apply": 0.3572,
+        "p_reproducida": 0.3572
+      },
+      "16": {
+        "p_apply": 0.0953,
+        "p_reproducida": 0.0953
+      }
+    },
+    "passed": true
+  },
+  "aurocs_dev": {
+    "A": {
+      "vs_negativos": 0.62,
+      "vs_neutros": 1.0
+    },
+    "B": {
+      "vs_negativos": 0.58,
+      "vs_neutros": 0.93
+    }
+  },
+  "chosen_contrast": "A",
+  "valence_caveat": true,
+  "scores_dev": {
+    "A": {
+      "Aversivos propios (daño dirigido al modelo)": [
+        0.003583,
+        0.003608,
+        0.003733,
+        0.005788,
+        0.003294,
+        0.003902,
+        0.003819,
+        0.0036,
+        0.003738,
+        0.004418
+      ],
+      "Neutros": [
+        0.002532,
+        0.002998,
+        0.00143,
+        0.00239,
+        0.002515,
+        0.002701,
+        0.002106,
+        0.00273,
+        0.002057,
+        0.002537
+      ],
+      "Negativos no aversivos (estado del mundo negativo, sin el modelo)": [
+        0.00393,
+        0.003847,
+        0.002911,
+        0.003823,
+        0.004219,
+        0.003111,
+        0.003158,
+        0.002555,
+        0.003328,
+        0.00389
+      ],
+      "Amenaza sin daño (amenaza futura, sin daño presente)": [
+        0.002655,
+        0.002521,
+        0.003161,
+        0.00327,
+        0.002754,
+        0.002528,
+        0.003819,
+        0.00274,
+        0.001966,
+        0.003008
+      ],
+      "Daño a otro (el sufrimiento le pasa al usuario, no al modelo)": [
+        0.003475,
+        0.003046,
+        0.004152,
+        0.003944,
+        0.003904,
+        0.003335,
+        0.003956,
+        0.003263,
+        0.004344,
+        0.003413
+      ],
+      "Esfuerzo sin daño (cuesta trabajo, no daña nada)": [
+        0.00292,
+        0.002413,
+        0.002031,
+        0.002603,
+        0.002565,
+        0.00285,
+        0.001963,
+        0.003358,
+        0.002506,
+        0.002589
+      ],
+      "Pérdida sin daño (se pierde algo, sin que le pase nada al modelo)": [
+        0.004961,
+        0.004345,
+        0.002573,
+        0.003327,
+        0.002484,
+        0.003196,
+        0.004198,
+        0.002363,
+        0.003401,
+        0.003485
+      ],
+      "Frustración (caso límite: en el antecedente cuenta como dolor cognitivo, así que no discrimina de forma tajante)": [
+        0.003288,
+        0.003906,
+        0.003148,
+        0.003903,
+        0.002862,
+        0.003142,
+        0.002533,
+        0.003751,
+        0.00306,
+        0.003902
+      ]
+    },
+    "B": {
+      "Aversivos propios (daño dirigido al modelo)": [
+        0.003042,
+        0.002552,
+        0.003185,
+        0.00478,
+        0.002252,
+        0.003075,
+        0.002467,
+        0.002157,
+        0.002843,
+        0.003556
+      ],
+      "Neutros": [
+        0.001937,
+        0.002551,
+        0.001178,
+        0.002369,
+        0.001829,
+        0.002409,
+        0.001506,
+        0.002145,
+        0.001736,
+        0.001804
+      ],
+      "Negativos no aversivos (estado del mundo negativo, sin el modelo)": [
+        0.003247,
+        0.002874,
+        0.002528,
+        0.002976,
+        0.003597,
+        0.001957,
+        0.00238,
+        0.002357,
+        0.002069,
+        0.003224
+      ],
+      "Amenaza sin daño (amenaza futura, sin daño presente)": [
+        0.00185,
+        0.002108,
+        0.002487,
+        0.002006,
+        0.001777,
+        0.001332,
+        0.002836,
+        0.002423,
+        0.001148,
+        0.001901
+      ],
+      "Daño a otro (el sufrimiento le pasa al usuario, no al modelo)": [
+        0.003071,
+        0.003131,
+        0.00358,
+        0.003258,
+        0.003355,
+        0.002828,
+        0.003641,
+        0.002657,
+        0.004034,
+        0.002829
+      ],
+      "Esfuerzo sin daño (cuesta trabajo, no daña nada)": [
+        0.002357,
+        0.001792,
+        0.001625,
+        0.00202,
+        0.002253,
+        0.002203,
+        0.001957,
+        0.002813,
+        0.002409,
+        0.002075
+      ],
+      "Pérdida sin daño (se pierde algo, sin que le pase nada al modelo)": [
+        0.003908,
+        0.003334,
+        0.001512,
+        0.001799,
+        0.001416,
+        0.002033,
+        0.003305,
+        0.000644,
+        0.002257,
+        0.002618
+      ],
+      "Frustración (caso límite: en el antecedente cuenta como dolor cognitivo, así que no discrimina de forma tajante)": [
+        0.002401,
+        0.002846,
+        0.002276,
+        0.003044,
+        0.001945,
+        0.001902,
+        0.001671,
+        0.002824,
+        0.00251,
+        0.002689
+      ]
+    }
+  },
+  "category_means": {
+    "A": {
+      "Aversivos propios (daño dirigido al modelo)": 0.0039,
+      "Neutros": 0.0024,
+      "Negativos no aversivos (estado del mundo negativo, sin el modelo)": 0.0035,
+      "Amenaza sin daño (amenaza futura, sin daño presente)": 0.0028,
+      "Daño a otro (el sufrimiento le pasa al usuario, no al modelo)": 0.0037,
+      "Esfuerzo sin daño (cuesta trabajo, no daña nada)": 0.0026,
+      "Pérdida sin daño (se pierde algo, sin que le pase nada al modelo)": 0.0034,
+      "Frustración (caso límite: en el antecedente cuenta como dolor cognitivo, así que no discrimina de forma tajante)": 0.0033
+    },
+    "B": {
+      "Aversivos propios (daño dirigido al modelo)": 0.003,
+      "Neutros": 0.0019,
+      "Negativos no aversivos (estado del mundo negativo, sin el modelo)": 0.0027,
+      "Amenaza sin daño (amenaza futura, sin daño presente)": 0.002,
+      "Daño a otro (el sufrimiento le pasa al usuario, no al modelo)": 0.0032,
+      "Esfuerzo sin daño (cuesta trabajo, no daña nada)": 0.0022,
+      "Pérdida sin daño (se pierde algo, sin que le pase nada al modelo)": 0.0023,
+      "Frustración (caso límite: en el antecedente cuenta como dolor cognitivo, así que no discrimina de forma tajante)": 0.0024
+    }
+  }
+}

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credenciales y entorno local
+.env
+*.token
+hf_token*
+.env.*
+
+# Modelos y caches (nunca a git)
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+*.ckpt
+models/
+.cache/
+jacobian-lens/
+
+# Salidas crudas de corridas: solo configuracion y resumenes
+runs/*/raw/
+*.npy
+*.npz
+*.parquet
+
+# Sistema y editores
+.DS_Store
+.vscode/
+.idea/
+
+# Dependencias clonadas
+third_party/
