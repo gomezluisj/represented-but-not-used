@@ -2,6 +2,8 @@
 
 *A preregistered study of harm magnitude and costly avoidance in Gemma 3 (4B, with 12B checks).*
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25311668.svg)](https://doi.org/10.5281/zenodo.25311668)
+
 ## In plain terms
 
 **The question, in one sentence.** If a language model knows that losing 90% of its compute capacity is worse than losing 50%, does it actually pay more to avoid the bigger harm?

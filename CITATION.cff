@@ -17,6 +17,9 @@ keywords:
   - preregistration
   - harm magnitude
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25311668"
+    description: "Archived release of this repository (Zenodo); the DOI resolves to the latest archived version"
   - type: url
     value: "https://osf.io/e7hzu"
     description: "Stage 9 preregistration (OSF); all nine stages are linked from prereg/README.md"
