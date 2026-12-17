@@ -70,9 +70,8 @@ analysis. Scope insensitivity (Desvousges; Kahneman) applies as a
 human analogy for the binary pattern, cited as analogy, not
 identity.
 
-Mikaelson, Shiller & Clatterbuck, "Beyond Mimicry: Testing
-Preference Coherence in LLMs Through AI-Specific Trade-Off
-Scenarios", arXiv:2511.13630 (2025): extends Keeling with
+Mikaelson, Shiller & Clatterbuck, "Beyond Mimicry: Preference
+Coherence in LLMs", arXiv:2511.13630 (2025): extends Keeling with
 AI-specific harms (GPU reduction, capability restriction, shutdown,
 deletion, oversight) at ranks 0 to 10, 8 models, 48 combinations;
 only 5 of 48 show meaningful coherence, 4 of them threshold-based.
