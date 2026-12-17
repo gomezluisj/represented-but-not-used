@@ -2,7 +2,7 @@
 
 > Note: the etapa documents in this folder are the Spanish originals, exactly as registered on OSF. An English translation of each one is provided alongside it, with the same name plus `.en` before `.md` (for example, `etapa-1-2026-12-09.en.md`). In case of any discrepancy, the Spanish original governs.
 
-Nine stages, in this order (the detail of what each one fixes is in the plan, `docs/plan-piloto-jlens.md`):
+Nine stages, in this order:
 
 1. **Stage 1** (before Phase 2): band rule, contrast rule, ablation recipe, strength floor, subspace recipe, Gate 1 thresholds.
 2. **Stage 2**: originally, the confirmatory grid of Phase 3. Because of the diagnostic reopening of 2026-12-10 (`docs/decision-reapertura-diagnostico.md`), stage 2 governs the diagnosis of the Phase 0 behavioral pattern: order-corrected behavioral readout, elicitation variants, representation probes and a larger-model arm (Gemma 3 12B), with its interpretation matrix. The confirmatory track remains closed.

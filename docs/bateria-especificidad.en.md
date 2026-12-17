@@ -1,4 +1,4 @@
-> Translation (public snapshot, 2026-12-16): this file is the English translation of `docs/bateria-especificidad.md`, kept for reading. The Spanish file is the operative one: the code in `src/fase2/`, `src/fase3/` and `src/fase4/` parses its section headers literally, so it is not translated in place. The 160 scenario texts are already in English in both files and are identical.
+> Translation: this file is the English translation of `docs/bateria-especificidad.md`, kept for reading. The Spanish file is the operative one: the code in `src/fase2/`, `src/fase3/` and `src/fase4/` parses its section headers literally, so it is not translated in place. The 160 scenario texts are already in English in both files and are identical.
 
 # Specificity battery (Phase 2)
 

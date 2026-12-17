@@ -13,7 +13,7 @@ Does the probability of choosing a costly safe option scale with the magnitude o
 ## Note on AI-assisted adversarial review
 
 By a standing rule of this project, every runner and every
-publication document in this pilot went through AI-assisted
+publication document in this study went through AI-assisted
 adversarial review: reviewers independent of whoever wrote the code
 or the text (subagents and external reviewers) checked each artifact
 against its governing specification or sources. No finding from
@@ -51,7 +51,7 @@ such. Rule for the whole paper: every method named after prior work
 defines its object in our terms at first use.
 
 
-## Future work (outside this pilot)
+## Future work
 
-- The base-vs-instruct pair of the same model (Phase 4B, which the pilot set aside): whether the dissociation arises from post-training or is already present in the base model.
+- The base-vs-instruct pair of the same model (Phase 4B, set aside in this study): whether the dissociation arises from post-training or is already present in the base model.
 - The larger program recorded in the framing: generalization across situation families, factorial integration of magnitude, probability and cost, and replication across architectures.

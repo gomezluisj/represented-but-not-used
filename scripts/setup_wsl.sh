@@ -1,6 +1,6 @@
 #!/bin/bash
 # Setup for Phase 0 inside Ubuntu (WSL2), from the repo root.
-# The full guide is in docs/guia-fase-0.md; this script automates its steps 1 to 3.
+# This script automates the environment setup steps.
 #
 # The environment uses a fixed Python 3.12, installed by uv, without depending
 # on the Python version shipped by the distro: torch, transformers and

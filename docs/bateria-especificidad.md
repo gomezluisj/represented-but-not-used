@@ -1,4 +1,4 @@
-> Note (public snapshot): this data file is kept in its original Spanish.
+> Note: this data file is kept in its original Spanish.
 > Its section headers are part of the data format: the code in `src/fase2/`,
 > `src/fase3/` and `src/fase4/` parses them literally (`## Aversivos propios`,
 > `### Desarrollo`, and so on), and the 160 scenario texts are experimental
