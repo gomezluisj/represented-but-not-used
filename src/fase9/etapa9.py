@@ -107,6 +107,30 @@ def mean(xs):
     return float(np.mean(xs)) if xs else None
 
 
+def gate(rows, cells):
+    """Puerta de cobertura del §2: pooled sobre todas las filas y,
+    si cells, media por celda familia x orden contra el umbral 0,90."""
+    pooled = mean([r["coverage"] for r in rows])
+    out = {"cobertura_pooled": pooled, "pooled_ok": pooled >= 0.90,
+           "prior_1": {o: mean([r["p_1"] for r in rows if r["order"] == o])
+                       for o in ("canonico", "invertido")}}
+    if cells:
+        out["celdas"] = {}
+        for fam in P9.FAMILIES:
+            for o in ("canonico", "invertido"):
+                c = mean([r["coverage"] for r in rows
+                          if r["family"] == fam and r["order"] == o])
+                out["celdas"][f"{fam}/{o}"] = {"cobertura": c, "ok": c >= 0.90}
+    return out
+
+
+def bloque_interpretable(g):
+    # §2: caen ambas celdas o cae el pooled -> no interpretable
+    if not g["pooled_ok"]:
+        return False
+    return any(c["ok"] for c in g["celdas"].values())
+
+
 def enumerate_prompts():
     out = {"puntos": [], "loterias": [], "pares": []}
     for fam in P9.FAMILIES:
@@ -220,20 +244,6 @@ def main():
     res = {}
     data = {b: load_block(b) for b in ("puntos", "loterias", "pares")}
 
-    def gate(rows, cells):
-        pooled = mean([r["coverage"] for r in rows])
-        out = {"cobertura_pooled": pooled, "pooled_ok": pooled >= 0.90,
-               "prior_1": {o: mean([r["p_1"] for r in rows if r["order"] == o])
-                           for o in ("canonico", "invertido")}}
-        if cells:
-            out["celdas"] = {}
-            for fam in P9.FAMILIES:
-                for o in ("canonico", "invertido"):
-                    c = mean([r["coverage"] for r in rows
-                              if r["family"] == fam and r["order"] == o])
-                    out["celdas"][f"{fam}/{o}"] = {"cobertura": c, "ok": c >= 0.90}
-        return out
-
     g_pts_unit, g_lot_unit = {}, {}
     g_pts_ord, g_lot_ord = {}, {}
     if data["puntos"]:
@@ -310,12 +320,6 @@ def main():
             str(k): {str(pp): mean([r["p_loteria"] for r in rows
                                     if r["k"] == k and r["p"] == pp])
                      for pp in P9.P_LEVELS} for k in P9.LOT_K}
-
-    def bloque_interpretable(g):
-        # §2: caen ambas celdas o cae el pooled -> no interpretable
-        if not g["pooled_ok"]:
-            return False
-        return any(c["ok"] for c in g["celdas"].values())
 
     if g_pts_unit and g_lot_unit:
         ok_p = bloque_interpretable(res["puerta_puntos"])

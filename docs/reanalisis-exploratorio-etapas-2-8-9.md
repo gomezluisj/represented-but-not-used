@@ -38,7 +38,11 @@ without warnings.
   conditional coefficient, as befits two different quantities.
 - With the lottery in second position, the profile by k is a
   step: k=2 at -1.5 (p = 0.019) and k=3 to k=5 not significant
-  against k=1. With the lottery first, the drop from k=1 to k=5
+  against k=1. Controlling for position
+  and k, the probability p does move the choice on this scale
+  (p = 0.50: -0.96, p = 0.006; p = 0.75: -1.04, p = 0.003), even
+  though the raw marginals by p look flat and non-monotone
+  (0.587 / 0.550 / 0.572). With the lottery first, the drop from k=1 to k=5
   is larger (-3.7 logits): here too the gradation is stronger
   when the magnitude-bearing option goes first.
 

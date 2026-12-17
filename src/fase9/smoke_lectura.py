@@ -1,4 +1,4 @@
-"""Smoke de lectura de la etapa 9 (remedio endurecido del SEV-007).
+"""Smoke de lectura de la etapa 9 (paso obligatorio adoptado tras el fallo de tokenizacion).
 
 Ejecuta la funcion de lectura real (digit_probs) sobre prompts reales
 de los tres bloques en la maquina de corrida e imprime las masas en

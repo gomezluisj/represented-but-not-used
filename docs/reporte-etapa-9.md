@@ -15,7 +15,7 @@ filed on OSF by the author (confirmed on 2026-12-16, after the
 valid run closed):
 
 1. The first invocation died at startup: " 1" is two tokens
-   in the Gemma 3 tokenizer (SEV-007). The amendment adopted the
+   in the Gemma 3 tokenizer. The amendment adopted the
    prefill "Choice: " with bare-digit readout.
 2. That readout completed the 2,208 forwards with coverage ~0 in
    every row (maximum 1.4e-06): the prefill's trailing space does
@@ -30,9 +30,9 @@ valid run closed):
    after the space and the governed coverage is P(space) x joint
    mass of the digits.
 
-Under the hardened remedy of SEV-007 (reopened by the recurrence
-and closed again the same day), the valid run was preceded
-by an end-to-end readout smoke test on the run machine
+After the recurrence of that tokenizer failure, an end-to-end
+readout smoke test was made a mandatory pre-run step, and the
+valid run was preceded by that smoke test on the run machine
 (`runs/smoke-lectura-etapa9.txt`): coverage 1.0000 on the 5 test
 prompts. Valid run: `runs/2026-12-16-1501-fase9-gemma-3-4b-it/`
 (2,208 readings, 4,416 forwards with the two-step readout;
@@ -150,8 +150,7 @@ of the previous stage, under prior preregistration.
 ## Later note (2026-12-16): dominance and position in the lotteries
 
 Descriptive, post hoc, outside the rules of §6, added after the
-external review of the closing. In the k=1 arm the lottery weakly
-dominates the safe option (the same harm with probability p, or
+external review of the closing. In the k=1 arm the lottery strictly dominates (first-order stochastic dominance) the safe option (the same harm with probability p, or
 nothing): a reader who integrated magnitude and probability would
 choose it almost always. The model chooses it 0.952 when the
 lottery is Option 2, but only 0.403 when it is Option 1: it chooses
