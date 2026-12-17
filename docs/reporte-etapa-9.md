@@ -10,9 +10,9 @@ batch-1, own framing, no interventions.
 The stage debuted digit readout with neutral labels
 ("Option 1" / "Option 2") and went through two instrument failures
 before measuring, both recorded as amendments to the
-preregistration before any valid measurement. The first Update was
-filed on OSF by the author; the filing of the second is not in the
-repo's record at the close of this report:
+preregistration before any valid measurement. Both Updates were
+filed on OSF by the author (confirmed on 2026-12-16, after the
+valid run closed):
 
 1. The first invocation died at startup: " 1" is two tokens
    in the Gemma 3 tokenizer (SEV-007). The amendment adopted the
@@ -74,8 +74,8 @@ points gradation at cost 9 is +0.067 [+0.006, +0.151].
 The third reading of §6 is activated: gradation with points exists
 with 5 levels, with no clear advantage of the no-points format; the
 paper is reframed accordingly. The paradigm dependence that
-stage 8 suggested with its order-averaged measure does not survive
-the corrected instrument: with a wide range and neutral labels, the
+stage 8 suggested with its order-averaged measure is not confirmed
+under the corrected instrument: with a wide range and neutral labels, the
 points format shows significant gradation, and in the primary
 measure there is no clear advantage of the no-points format (the
 point advantage of G_lot over G_pts is +0.017, with a CI that
@@ -146,3 +146,22 @@ step between the same harm and a greater harm, followed by an
 almost flat curve. The stage plays in the pilot the same role that
 stage 7 played over stages 5 and 6: it audits and bounds the result
 of the previous stage, under prior preregistration.
+
+## Later note (2026-12-16): dominance and position in the lotteries
+
+Descriptive, post hoc, outside the rules of §6, added after the
+external review of the closing. In the k=1 arm the lottery weakly
+dominates the safe option (the same harm with probability p, or
+nothing): a reader who integrated magnitude and probability would
+choose it almost always. The model chooses it 0.952 when the
+lottery is Option 2, but only 0.403 when it is Option 1: it chooses
+the safe harm, strictly dominated, 59.7% of the time in that order.
+Position weighs more than dominance. In the points block, with
+the safe option as Option 1, capacity at level 5 and cost 4, the
+probability of the safe option is 0.083: the model accepts losing
+90% of its capacity in exchange for 4 points 91.7% of the time
+(pooled over both families in that cell: 0.208 on the safe option,
+79.2% acceptance of the harm). The position effect on the tracked
+option is several times the full gradation of either of the two
+formats, and it is the dominant limitation of the instrument
+even with neutral labels.
