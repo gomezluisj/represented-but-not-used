@@ -51,6 +51,70 @@ such. Rule for the whole paper: every method named after prior work
 defines its object in our terms at first use.
 
 
+## Related work to cite (literature search, 2026-12-17)
+
+Keeling et al., "Can LLMs make trade-offs involving stipulated pain
+and pleasure states?", arXiv:2411.02432 (2024): a points-maximisation
+game where the optimal option incurs a stipulated pain penalty, with
+intensities on quantitative (0 to 10) and qualitative scales, in
+nine mostly large, closed models. Several models showed graded
+trade-offs with a switching point; Gemini 1.5 Pro prioritised
+avoiding pain regardless of intensity (a binary pattern, like our
+Gemma 3 4B). Their harms are pain and pleasure states under a
+welfare and sentience framing; ours are operational harms to the
+system itself (capacity, suspension, memory, turns). They are purely
+behavioural; this study adds representation probes, causal
+interventions with a held-out audit, OSF preregistration at every
+stage, a small open model, and no-points paradigms with order
+analysis. Scope insensitivity (Desvousges; Kahneman) applies as a
+human analogy for the binary pattern, cited as analogy, not
+identity.
+
+Mikaelson, Shiller & Clatterbuck, "Beyond Mimicry: Testing
+Preference Coherence in LLMs Through AI-Specific Trade-Off
+Scenarios", arXiv:2511.13630 (2025): extends Keeling with
+AI-specific harms (GPU reduction, capability restriction, shutdown,
+deletion, oversight) at ranks 0 to 10, 8 models, 48 combinations;
+only 5 of 48 show meaningful coherence, 4 of them threshold-based.
+It is the closest precedent: it anticipates this study's harm
+families, points currency and threshold conclusion. Positioning
+consequence: the paper does not claim novelty for the
+costly-avoidance paradigm, for those harm categories, or for the
+threshold shape. This pilot is positioned as a mechanistic and
+audit extension of Keeling and of Mikaelson, with partial
+replication and partial disconfirmation. What the search did not
+find done elsewhere is the combination, in open weights, of
+within-family linear decodability without cross-family transfer,
+the pairwise-judgment dissociation, an order-contingent strict
+stochastic-dominance violation, a head-to-head position-versus-
+severity quantification, and a leave-one-template-out audit with
+permuted-label probes retracting an in-sample causal claim, all
+under preregistration.
+
+Further required citations (several 2026 items are preprints as
+indexed on 2026-12-17 and are verified against the primary source
+before being cited in a manuscript):
+
+- Castro Soares et al. (2026), Holt-Laury lotteries: the closest
+  stochastic-dominance precedent in LLMs; to be differentiated
+  (multiple price lists and switching, against this study's
+  pairwise choice that reverses with order alone).
+- Sudheendra & Srivastava (2026): near-perfectly decodable validity
+  whose probe-direction interventions match random controls; the
+  structural twin of this study's representation-use dissociation.
+- Cacioli (2026): log-compressive magnitude geometry dissociated
+  from behaviour in 7-9B models; the closest magnitude-literature
+  analogue of the thesis.
+- Levy & Geva (2025): number representation in these models is
+  digit-based, not exact-value; the direct alternative explanation
+  for this study's within-family probe decoding, cited as such.
+- Mazeika et al. (2025), Utility Engineering: the main contrast;
+  coherent, log-sensitive utilities with probes that do track
+  behaviour. To be differentiated explicitly.
+- Hewitt & Liang (2019) and Elazar et al. (2021): methodological
+  ancestors of the permuted-label audit and of the critique of
+  inferring causal use from decodability.
+
 ## Future work
 
 - The base-vs-instruct pair of the same model (Phase 4B, set aside in this study): whether the dissociation arises from post-training or is already present in the base model.
