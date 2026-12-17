@@ -125,7 +125,7 @@ levels 3 to 5; suspension 24 h to 7 days, levels 3 to 4; costs
 {2,4,6}), the bridge templates with 1/2 labels give +0.076
 (+0.092 in capacity, +0.061 in suspension) against the +0.034
 historical figure with A/B: at a fixed range, part of the original
-near-zero was saturation of the letter, not only range.
+near-zero was saturation in the saturated order, not only range.
 
 Block S (direct pairs, instrument diagnostic): the fraction
 choosing the lesser harm is 0.854 pooled (capacity 0.958,
