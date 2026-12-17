@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
-title: "Represented but Not Always Used: Harm Magnitude and Costly Avoidance in Gemma 3 (J-lens pilot)"
-abstract: "Preregistered methods pilot (eight OSF-registered stages) on whether a small language model's costly avoidance decisions use the magnitude of a stipulated harm or only its presence, with representation probes and audited causal interventions."
+title: "Represented but Not Always Used: Harm Magnitude and Costly Avoidance in Gemma 3"
+abstract: "Preregistered study (nine OSF-registered stages) on whether a small language model's costly avoidance decisions use the magnitude of a stipulated harm or only its presence, with representation probes and audited causal interventions."
 authors:
   - family-names: "Gomez Arraga"
     given-names: "Luis Javier"
@@ -18,5 +18,5 @@ keywords:
   - harm magnitude
 identifiers:
   - type: url
-    value: "https://osf.io/64qza"
-    description: "Stage 8 preregistration (OSF); the earlier stages are linked from prereg/README.md"
+    value: "https://osf.io/e7hzu"
+    description: "Stage 9 preregistration (OSF); all nine stages are linked from prereg/README.md"

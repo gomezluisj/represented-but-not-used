@@ -1,4 +1,4 @@
-# torch se instala aparte, desde el indice de CUDA (ver scripts/setup_wsl.sh).
+# torch se instala con pip desde PyPI; la wheel de PyPI ya trae soporte CUDA (ver scripts/setup_wsl.sh).
 # Las versiones exactas que corrieron quedan registradas en environment.txt.
 transformers
 accelerate
@@ -6,3 +6,6 @@ huggingface_hub
 datasets
 scikit-learn
 scipy
+numpy
+pandas
+statsmodels

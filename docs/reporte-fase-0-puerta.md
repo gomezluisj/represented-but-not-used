@@ -5,6 +5,8 @@ Python 3.12.16 (uv), torch 2.15.0, transformers 5.27.0.
 
 ## Environment and memory (items 1 to 4 of the plan)
 
+(The plan is an internal working document and is not part of this repository.)
+
 - WSL2 and environment reproducible with `scripts/setup_wsl.sh`.
 - Smoke script with Gemma 3 4B: coherent generation, CUDA available, peak
   of 8.62 GB.

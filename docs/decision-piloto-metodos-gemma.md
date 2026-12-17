@@ -20,6 +20,7 @@ a selection by the gate; it is recorded as what it is.
   reported with their data saved.
 - **Phase 1 (familiarization) and Phase 2 (validation of the J-lens
   with the specificity battery) advance as they are in the plan.**
+  (The plan is an internal working document and is not part of this repository.)
   They do not depend on the behavioral gate: they measure the
   procedure and the representations, not the model's choices. Gemma
   3 4B also keeps the Phase 4B comparison in principle, by having
@@ -47,6 +48,6 @@ round 3 of this gate.
 
 ## Next
 
-Phase 1, item 1 of the plan: study the mechanism with the from-scratch
+Phase 1, item 1 of the plan (an internal working document, not part of this repository): study the mechanism with the from-scratch
 implementation from the blog (Qwen2.5-1.5B) and go through the
 complete official notebook.

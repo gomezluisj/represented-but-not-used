@@ -227,3 +227,14 @@ strengthens localizing the phenomenon in the points paradigm,
 without formally closing the paradigm-vs-position separation (that
 would require a preregistered design with the order fixed or neutral
 labels).
+
+
+## Later note (2026-12-16)
+
+Stage 9 ran the preregistered test this report calls for (neutral
+labels, order separated by design) and did not confirm the paradigm
+localization: the primary format contrast was +0.017 with a cluster
+CI of [-0.114, +0.144]. The reading that stands is the stage 9
+report's: gradation in the points format exists at five levels, and
+no clear advantage of the no-points format is established. The
+section above is the reading as it stood at the close of stage 8.

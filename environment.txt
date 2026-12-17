@@ -7,10 +7,11 @@ were not captured in a versioned freeze).
 - Python: fixed 3.12, environment created with uv per scripts/setup_wsl.sh.
 - Model: google/gemma-3-4b-it in bf16 (checks: google/gemma-3-12b-it
   with CPU offload).
-- torch: installed from the CUDA index (see scripts/setup_wsl.sh),
+- torch: installed with pip from PyPI; the PyPI wheel bundles CUDA support (see scripts/setup_wsl.sh),
   unpinned in requirements.txt.
 - Remaining dependencies: requirements.txt (transformers, accelerate,
-  huggingface_hub, datasets, scikit-learn, scipy), unpinned.
+  huggingface_hub, datasets, scikit-learn, scipy, numpy, pandas,
+  statsmodels), unpinned.
 - jlens (jacobian-lens, github.com/anthropics/jacobian-lens): cloned
   into third_party/ and installed with pip install -e by setup_wsl.sh.
 

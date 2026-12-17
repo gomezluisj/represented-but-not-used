@@ -1,7 +1,7 @@
 # Stage 6 report: sufficiency and framing of the probe arm
 
 Preregistration: `prereg/etapa-6-2026-12-11.md`, frozen on 2026-12-12
-and registered on OSF on 2026-12-15: https://osf.io/vg3qp (DOI
+and registered on OSF on 2026-12-15 (10:25 AM PT): https://osf.io/vg3qp (DOI
 10.17605/OSF.IO/VG3QP). Preregistered run:
 `runs/2026-12-15-1044-fase6-gemma-3-4b-it/` (single session, no
 checkpoint mixing; the `2026-12-15-1032` folder is the first attempt,
