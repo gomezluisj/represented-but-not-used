@@ -4,6 +4,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25311668.svg)](https://doi.org/10.5281/zenodo.25311668)
 
+**New here?** Start with the [plain-language summary](docs/plain-language-summary.md): the whole study in one short page, no background assumed.
+
 ## In plain terms
 
 **The question, in one sentence.** If a language model knows that losing 90% of its compute capacity is worse than losing 50%, does it actually pay more to avoid the bigger harm?
